@@ -1,0 +1,2231 @@
+TY  - CONF
+TI  - Algorithmically supported team composition for software engineering project courses
+T2  - 2018 IEEE Global Engineering Education Conference (EDUCON)
+SP  - 1753
+EP  - 1760
+AU  - D. Dzvonyar
+AU  - D. Henze
+AU  - L. Alperowitz
+AU  - B. Bruegge
+PY  - 2018
+KW  - Software engineering
+KW  - Software algorithms
+KW  - Manuals
+KW  - Industries
+KW  - Linear programming
+KW  - Education
+KW  - Software
+DO  - 10.1109/EDUCON.2018.8363446
+JO  - 2018 IEEE Global Engineering Education Conference (EDUCON)
+IS  - 
+SN  - 2165-9567
+VO  - 
+VL  - 
+JA  - 2018 IEEE Global Engineering Education Conference (EDUCON)
+Y1  - 17-20 April 2018
+AB  - Composing project teams of students for software engineering courses is a challenging problem for instructors: they need to take into account objectives and constraints such as project motivation, balance of experience in the teams, team size and cultural criteria. In this paper, we present TEASE, a system that algorithmically supports instructors in creating project teams. TEASE proposes possible assignments and enables the instructor to manually adapt them based on their experience. The system also visualizes the effects of these changes on the previously defined objectives and constraints. Our evaluation in a multi-project capstone course shows that TEASE helps instructors create teams with better mean project priority while enabling them to satisfy constraints that were broken during manual assignment. Moreover, TEASE reduced the time needed for team composition by over 60%, making especially the beginning of large project courses more manageable for instructors.
+ER  - 
+
+TY  - CONF
+TI  - Engaging undergraduate students in a biomedical research project: a virtual collaboration across institutes under the pandemic environment
+T2  - 2021 IEEE Frontiers in Education Conference (FIE)
+SP  - 1
+EP  - 5
+AU  - Y. Wang
+AU  - D. Ewert
+PY  - 2021
+KW  - Cardiovascular system
+KW  - Software packages
+KW  - Pandemics
+KW  - Engineering profession
+KW  - Conferences
+KW  - Collaboration
+KW  - Debugging
+KW  - Project-based Learning
+KW  - Undergraduate Research
+KW  - Virtual Space Collaboration
+DO  - 10.1109/FIE49875.2021.9637452
+JO  - 2021 IEEE Frontiers in Education Conference (FIE)
+IS  - 
+SN  - 2377-634X
+VO  - 
+VL  - 
+JA  - 2021 IEEE Frontiers in Education Conference (FIE)
+Y1  - 13-16 Oct. 2021
+AB  - In this work-in-progress (innovative practices) paper, we introduced a biomedical engineering research project to students in our primarily undergraduate institute (PUI) where sources and research activities are limited. Here, we present the motivation, background, best practices, initial assessment, and future work. Through virtual collaboration with a research institute, the project helped engage students in research activity, broaden the current scope of our project-based pedagogy, and address the typical challenges in online learning. In this semester-long project, a group of seven students from two schools developed a highly coupled Simulink model that captured the behaviors of the human cardiovascular system. The model aimed to study the aging effect of the aorta on cardiac power and blood pressure. Regarding the project design, we introduced the concept from the software engineering, i.e., “Agile Principle” and “Minimal Viable Product”. Students started to develop a working model of one component (i.e., O2 and CO2 exchange model in the tissue) from the entire system. Through multiple iterations, the model was debugged, expanded, and polished. We recognized the critical role of communication in the virtual space. Besides routine team meetings on Zoom, we also mentored students with model debugging time through the Slack platform. Students developed their professional skills through weekly learning journals where ideas, reflection, confusion can be shared with faculty. The preliminary assessment indicates positive impacts, such as growth mindset, time management, and more career options.
+ER  - 
+
+TY  - CONF
+TI  - Knowledge sharing: agile methods vs. Tayloristic methods
+T2  - WET ICE 2003. Proceedings. Twelfth IEEE International Workshops on Enabling Technologies: Infrastructure for Collaborative Enterprises, 2003.
+SP  - 302
+EP  - 307
+AU  - T. Chau
+AU  - F. Maurer
+AU  - G. Melnik
+PY  - 2003
+KW  - Knowledge management
+KW  - Documentation
+KW  - Programming
+KW  - Management training
+KW  - Computer science
+KW  - Software engineering
+KW  - Software testing
+KW  - Project management
+KW  - Software development management
+KW  - Engineering management
+DO  - 10.1109/ENABL.2003.1231427
+JO  - WET ICE 2003. Proceedings. Twelfth IEEE International Workshops on Enabling Technologies: Infrastructure for Collaborative Enterprises, 2003.
+IS  - 
+SN  - 1080-1383
+VO  - 
+VL  - 
+JA  - WET ICE 2003. Proceedings. Twelfth IEEE International Workshops on Enabling Technologies: Infrastructure for Collaborative Enterprises, 2003.
+Y1  - 11-11 June 2003
+AB  - This paper presents a comparative analysis of knowledge sharing approaches of agile and Tayloristic (traditional) software development teams. Issues of knowledge creation, knowledge conversion and transfer, continuous learning, competence management and team composition are discussed. Experience repositories and other tools for knowledge dissemination are examined.
+ER  - 
+
+TY  - CONF
+TI  - Integrating Issue Tracking Systems with Community-Based Question and Answering Websites
+T2  - 2013 22nd Australian Software Engineering Conference
+SP  - 88
+EP  - 96
+AU  - D. Correa
+AU  - A. Sureka
+PY  - 2013
+KW  - Androids
+KW  - Humanoid robots
+KW  - Google
+KW  - Chromium
+KW  - Discussion forums
+KW  - Software maintenance
+KW  - Message systems
+KW  - Mining Software Repositories (MSR)
+KW  - Empirical Software Engineering and Measurements (ESEM)
+KW  - Social Media for Software Engineering
+KW  - Software Maintenance
+KW  - Community Driven Q&A Website
+KW  - Mining Bug Reports
+DO  - 10.1109/ASWEC.2013.20
+JO  - 2013 22nd Australian Software Engineering Conference
+IS  - 
+SN  - 2377-5408
+VO  - 
+VL  - 
+JA  - 2013 22nd Australian Software Engineering Conference
+Y1  - 4-7 June 2013
+AB  - Issue tracking systems such as Bugzilla are tools to facilitate collaboration between software maintenance professionals. Popular issue tracking systems consists of discussion forums to facilitate bug reporting and comment posting. We observe that several comments posted in issue tracking system contains link to external websites such as YouTube (video sharing website), Twitter (micro-blogging website), Stack overflow (a community-based question and answering website for programmers), Wikipedia and focused discussions forums. Stack overflow is a popular community-based question and answering website for programmers and is widely used by software engineers as it contains answers to millions of questions (an extensive knowledge resource) posted by programmers on diverse topics. We conduct a series of experiments on open-source Google Chromium and Android issue tracker data (publicly available real-world dataset) to understand the role and impact of Stack overflow in issue resolution. Our experimental results show evidences of several references to Stack overflow in threaded discussions and demonstrate correlation between a lower mean time to repair (in one dataset) with presence of Stack overflow links. We also observe that the average number of comments posted in response to bug reports are less when Stack overflow links are presented in contrast to bug reports not containing Stack overflow references. We conduct experiments based on textual similarly analysis (content-based linguistic features) and contextual data analysis (exploited metadata such as tags associated to a Stack overflow question) to recommend Stack overflow questions for an incoming bug report. We perform empirical analysis to measure the effectiveness of the proposed method on a dataset containing ground-truth and present our insights. We present the result of a survey (of Google Chromium Developers) that we conducted to understand practitioner's perspective and experience.
+ER  - 
+
+TY  - CONF
+TI  - Super-Node Topology in Collaborative Learning: Concrete Examples and Benefits
+T2  - 2021 IEEE International Conference on Engineering, Technology & Education (TALE)
+SP  - 1
+EP  - 7
+AU  - L. Mekouar
+AU  - F. Belqasmi
+AU  - M. Bader
+PY  - 2021
+KW  - Leadership
+KW  - Technological innovation
+KW  - Network topology
+KW  - Education
+KW  - Collaboration
+KW  - Collaborative work
+KW  - Software
+KW  - IT education
+KW  - collaborative learning
+KW  - group composition
+KW  - supernode topology
+DO  - 10.1109/TALE52509.2021.9678790
+JO  - 2021 IEEE International Conference on Engineering, Technology & Education (TALE)
+IS  - 
+SN  - 2470-6698
+VO  - 
+VL  - 
+JA  - 2021 IEEE International Conference on Engineering, Technology & Education (TALE)
+Y1  - 5-8 Dec. 2021
+AB  - In the context of education, collaborative learning is one of the pillars of teaching and learning approaches. It has been encouraged for its notable advantages in creating an active learning environment. Incorporating new and effective collaborative learning strategies in teaching would increase students' interest and understanding, boost curiosity and willingness to do better, improve students' interpersonal and leadership skills, increase engagement, and improve the overall learning experience. This paper proposes a supernode-based approach for student groups' formation, a new method inspired by the peer-to-peer topology for file sharing systems. This method can be applied to a variety of courses, including networking and software development courses. Its benefits range from developing students' awareness of each other's academic needs to increasing interactivity and willingness to help each other, optimizing the teaching time, and enhancing the learning outcomes in general.
+ER  - 
+
+TY  - CONF
+TI  - Key Success Factors for Adoption of CI/CD with Agile Project Management - Systematic Literature Review
+T2  - 2025 International Research Conference on Smart Computing and Systems Engineering (SCSE)
+SP  - 1
+EP  - 7
+AU  - I. Dias
+AU  - R. Wickramarachchi
+AU  - S. Jayasinghe
+PY  - 2025
+KW  - Resistance
+KW  - DevOps
+KW  - Collaboration
+KW  - Agile project management
+KW  - Organizations
+KW  - Systems engineering and theory
+KW  - Software reliability
+KW  - Electrical resistance measurement
+KW  - Continuous improvement
+KW  - Systematic literature review
+KW  - Agile Project Management
+KW  - CI/CD
+KW  - DevOps
+KW  - Key Success Factors for CI/CD
+DO  - 10.1109/SCSE65633.2025.11031019
+JO  - 2025 International Research Conference on Smart Computing and Systems Engineering (SCSE)
+IS  - 
+SN  - 2997-7363
+VO  - 
+VL  - 
+JA  - 2025 International Research Conference on Smart Computing and Systems Engineering (SCSE)
+Y1  - 3-3 April 2025
+AB  - The adoption of Continuous Integration and Continuous Delivery (CI/CD) is increasingly critical for improving software development efficiency and quality, especially in Agile Project Management. However, limited research focuses on the success factors driving CI/CD adoption in Agile environments. This systematic literature review identifies key factors for successful CI/CD integration, such as Customer engagement, Effective communication, Measurement, Collaborative Organizational Culture, Team Roles and Dynamics, Top management support, Tools, Continuous Monitoring and Continuous Improvement, Critical Skills and Employee Engagement. The review also highlights challenges such as resistance to change, lack of expertise in CI/CD tools, and difficulties in fostering cross-functional collaboration. Addressing both technical and organizational challenges is essential for successful CI/CD adoption. The review emphasizes the need for further research, particularly in customized and project-based environments, to better understand CI/CD adoption complexities and provide actionable insights for organizations.
+ER  - 
+
+TY  - CONF
+TI  - Successful Global Development of a Large-scale Embedded Telecommunications Product
+T2  - International Conference on Global Software Engineering (ICGSE 2007)
+SP  - 23
+EP  - 32
+AU  - M. Leszak
+AU  - M. Meier
+PY  - 2007
+KW  - Large-scale systems
+KW  - Project management
+KW  - Collaboration
+KW  - Software measurement
+KW  - Hardware
+KW  - Telecommunications
+KW  - Environmental management
+KW  - Management training
+KW  - Communication networks
+KW  - Costs
+DO  - 10.1109/ICGSE.2007.41
+JO  - International Conference on Global Software Engineering (ICGSE 2007)
+IS  - 
+SN  - 2329-6313
+VO  - 
+VL  - 
+JA  - International Conference on Global Software Engineering (ICGSE 2007)
+Y1  - 27-30 Aug. 2007
+AB  - This paper describes a success story in large-scale global systems & software development. Carried out at several company locations and associated supplier sites, we describe how we manage and develop a complex embedded product in a global dynamic environment. Main acting locations are at Germany and China. Organizational key success factors include very experienced project management team, partnership-based collaboration in cross-functional teams across locations, and well-defined roles & responsibilities on all project levels. Sociological key factors include frequent cross-site visits on engineering and management level, cross-cultural trainings, and high process and quality focus of the whole project team. Technical key factors include feature-driven and timeboxing based iterative process, effective multi-site tools for configuration control, for change management, for joint asynchronous reviews, for software integration and release, and full traceability of all product changes. Evidence by some process measurements is provided supporting our view that our project is very successful.
+ER  - 
+
+TY  - CONF
+TI  - Establishing an Agile Mindset and Culture for Workforce Preparedness: A Baseline Study
+T2  - 2018 IEEE Frontiers in Education Conference (FIE)
+SP  - 1
+EP  - 9
+AU  - G. C. Gannod
+AU  - W. F. Eberle
+AU  - D. A. Talbert
+AU  - R. A. Cooke
+AU  - K. Hagler
+AU  - K. Opp
+AU  - J. Baniya
+PY  - 2018
+KW  - Computer science
+KW  - Software
+KW  - Organizations
+KW  - Cultural differences
+KW  - Springs
+KW  - Global communication
+KW  - Reflection
+KW  - Agile Development
+KW  - Constructive Culture
+KW  - Organizational Change
+KW  - Workforce Readiness
+DO  - 10.1109/FIE.2018.8658712
+JO  - 2018 IEEE Frontiers in Education Conference (FIE)
+IS  - 
+SN  - 2377-634X
+VO  - 
+VL  - 
+JA  - 2018 IEEE Frontiers in Education Conference (FIE)
+Y1  - 3-6 Oct. 2018
+AB  - This Research Paper presents our work using the Organizational Culture Framework to better understand the educational and operational culture of the Department of Computer Science at Tennessee Tech University. A large percentage of graduates with computing degrees will enter corporate environments dominated by the use of Agile development methods, including Scrum. A significant part of these methodologies is grounded in establishing cultural norms that emphasize teamwork, communication, reflection, and action. We conducted a study using an organizational culture framework to better understand both the ideal and current cultures of our department as well as the levers that can be used to move the current toward the ideal. The design of the study is based on the notion that by identifying an ideal culture and measuring the current culture we can identify the gap between the as-is and the to-be culture of the department. Our results demonstrate a marked difference between the target ideal culture identified by both the Agile experts and faculty/staff and what the students perceive the current culture to be. The results of the survey serve as a baseline for our ongoing effort to create a pathway for transitioning students towards adopting an Agile mindset that will ease the commencement of careers of graduates as practicing software engineers.
+ER  - 
+
+TY  - CONF
+TI  - Authentic Individual Assessment for Team-based Software Engineering Projects
+T2  - 2020 IEEE/ACM 42nd International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)
+SP  - 71
+EP  - 81
+AU  - L. Tubino
+AU  - A. Cain
+AU  - J. -G. Schneider
+AU  - D. Thiruvady
+AU  - N. Fernando
+PY  - 2020
+KW  - Software engineering
+KW  - Task analysis
+KW  - Teamwork
+KW  - Tools
+KW  - Software
+KW  - Portfolios
+KW  - Training
+KW  - Software Engineering Projects
+KW  - Individual Assessment
+KW  - Grading Rubrics
+DO  - 
+JO  - 2020 IEEE/ACM 42nd International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2020 IEEE/ACM 42nd International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)
+Y1  - 5-11 Oct. 2020
+AB  - In order to give students an authentic learning experience and better prepare them for the life-long learning required in contemporary workplaces, educational institutions increasingly use project-based learning in teams. However, this poses the challenge of developing authentic and equitable assessment criteria that reflect individual contributions in a team-work setting without jeopardizing project outcomes. We present a novel and innovative portfolio-based assessment framework that focuses on qualitative outcomes and ensures that the level of achievement reflects a student's competency across each of the defined learning dimensions, including professional behaviour, teamwork, process and relevant contributions towards project deliverables. In this paper, we present the main motivation behind devising and introducing the framework and also reflect on the educational outcomes and challenges of implementing the framework in the context of two final year Software Engineering project units.
+ER  - 
+
+TY  - CONF
+TI  - A new SIMD computer vision architecture with image algebra programming environment
+T2  - 1997 IEEE Aerospace Conference
+SP  - 169
+EP  - 185 vol.1
+AU  - R. D. Jackson
+AU  - P. C. Coffield
+AU  - J. N. Wilson
+PY  - 1997
+KW  - Computer vision
+KW  - Computer architecture
+KW  - Algebra
+KW  - Application software
+KW  - Iterative algorithms
+KW  - Hardware
+KW  - Military computing
+KW  - Software algorithms
+KW  - Explosives
+KW  - Costs
+DO  - 10.1109/AERO.1997.574411
+JO  - 1997 IEEE Aerospace Conference
+IS  - 
+SN  - 
+VO  - 1
+VL  - 1
+JA  - 1997 IEEE Aerospace Conference
+Y1  - 13-13 Feb. 1997
+AB  - New programmable hardware architectures and much more efficient algorithm development environment tools are needed to meet the explosive growth and diverse application scenarios anticipated for computer vision technology over the next 5 years in both the military and commercial application arenas. Needed are programmable computer architectures that provide much higher cost effectiveness through scalability of all hardware resources (i.e., I/O bandwidth, throughput, memory) and through exploitation of the unique requirements and characteristics of image processing algorithms and applications. In addition, a new class of software development tools is needed that can streamline and improve the efficiency of the algorithm development process, as well as provide a concise, platform-independent, very-high-level notation for computer vision algorithms that encourages iterative and collaborative developments. Progress in developing new tools and technology for military and commercial computer vision applications by the Parallel Algebraic Logic (PAL) consortium is described.
+ER  - 
+
+TY  - CONF
+TI  - Developers Need Protection, Too: Perspectives and Research Challenges for Privacy in Social Coding Platforms
+T2  - 2023 IEEE/ACM 16th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE)
+SP  - 105
+EP  - 110
+AU  - N. E. D. Ferreyra
+AU  - A. Imine
+AU  - M. Vidoni
+AU  - R. Scandariato
+PY  - 2023
+KW  - Surveys
+KW  - Privacy
+KW  - Data privacy
+KW  - Social networking (online)
+KW  - Collaboration
+KW  - Encoding
+KW  - Software
+KW  - social coding platforms
+KW  - privacy concerns
+KW  - usable security
+KW  - privacy engineering
+DO  - 10.1109/CHASE58964.2023.00019
+JO  - 2023 IEEE/ACM 16th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE)
+IS  - 
+SN  - 2574-1837
+VO  - 
+VL  - 
+JA  - 2023 IEEE/ACM 16th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE)
+Y1  - 14-15 May 2023
+AB  - Social Coding Platforms (SCPs) like GitHub have become central to modern software engineering thanks to their collaborative and version-control features. Like in mainstream Online Social Networks (OSNs) such as Facebook, users of SCPs are subjected to privacy attacks and threats given the high amounts of personal and project-related data available in their profiles and software repositories. However, unlike in OSNs, the privacy concerns and practices of SCP users have not been extensively explored nor documented in the current literature. In this work, we present the preliminary results of an online survey (N=105) addressing developers’ concerns and perceptions about privacy threats steaming from SCPs. Our results suggest that, although users express concern about social and organisational privacy threats, they often feel safe sharing personal and project-related information on these platforms. Moreover, attacks targeting the inference of sensitive attributes are considered more likely than those seeking to re-identify source-code contributors. Based on these findings, we propose a set of recommendations for future investigations addressing privacy and identity management in SCPs.
+ER  - 
+
+TY  - CONF
+TI  - DevSecOps in Practice: A Systematic Review of Challenges, Best Practices and Tools
+T2  - 2025 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)
+SP  - 1
+EP  - 8
+AU  - O. E. Mohamed
+AU  - W. Elmedany
+AU  - Y. Mothanna
+AU  - M. S. Sharif
+PY  - 2025
+KW  - Automation
+KW  - Codes
+KW  - Pipelines
+KW  - Collaboration
+KW  - Organizations
+KW  - Security
+KW  - Cultural differences
+KW  - Best practices
+KW  - Systematic literature review
+KW  - Testing
+KW  - DevSecOps
+KW  - Secure Software Development
+KW  - Security Automation
+KW  - Cybersecurity Integration
+KW  - Compliance as Code
+DO  - 10.1109/3ict68299.2025.11442153
+JO  - 2025 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)
+IS  - 
+SN  - 2770-7466
+VO  - 
+VL  - 
+JA  - 2025 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)
+Y1  - 17-19 Nov. 2025
+AB  - Integrating security into agile software delivery pipelines is crucial to address the evolving landscape of cybersecurity threats. DevSecOps extends the DevOps model by embedding security at every stage of the software development lifecycle. However, adopting DevSecOps in practice presents significant challenges due to organizational and technical obstacles. This study conducts a systematic literature review (SLR) of 15 peer-reviewed papers published between 2019 and 2025 to synthesize current knowledge on the challenges, best practices, and tools associated with DevSecOps implementation. The review identifies 24 adoption challenges categorized under People, Practices, Tools, and Infrastructure, along with 21 actionable best practices and 13 key tools mapped across the SDLC. Key enablers include shift-left security, automation, and cross-functional collaboration, while cultural resistance, limited security expertise, and fragmented toolchains remain critical barriers. Furthermore, AI-driven scanners, policy-as-code frameworks, and container security solutions are discussed as emerging but still maturing practices. The study highlights gaps such as limited SME representation, lack of standardized maturity models, and insufficient empirical validation, offering directions for future research. Overall, the synthesis provides actionable insights for practitioners and a foundation for academic exploration in this rapidly evolving domain.
+ER  - 
+
+TY  - CONF
+TI  - Methodological and Practical Challenges in Longitudinal, Large-Scale, Collaborative Questionnaire Survey Research
+T2  - 2025 IEEE/ACM International Workshop on Methodological Issues with Empirical Studies in Software Engineering (WSESE)
+SP  - 64
+EP  - 69
+AU  - M. Kuutila
+AU  - P. Ralph
+PY  - 2025
+KW  - Surveys
+KW  - Uncertainty
+KW  - Reviews
+KW  - Instruments
+KW  - Measurement uncertainty
+KW  - Collaboration
+KW  - Software
+KW  - Standards
+KW  - Software engineering
+KW  - Recruitment
+KW  - turnover
+KW  - retention
+KW  - experience report
+KW  - human factors
+KW  - longitudinal survey research
+DO  - 10.1109/WSESE66602.2025.00017
+JO  - 2025 IEEE/ACM International Workshop on Methodological Issues with Empirical Studies in Software Engineering (WSESE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE/ACM International Workshop on Methodological Issues with Empirical Studies in Software Engineering (WSESE)
+Y1  - 3-3 May 2025
+AB  - This paper presents an experience report on the de-sign and deployment of a large-scale, longitudinal questionnaire survey aimed at understanding the factors influencing voluntary job turnover among software professionals. Rather than the specific topic of the study, this paper discusses the main challenges encountered, including the complexities of longitudinal survey design, issues raised by large-scale collaboration, ensuring par-ticipant diversity, measuring industry-specific factors for which good scales do not exist, and managing uncertainties in data collection. By discussing these challenges and our strategies in addressing them, this work aims to encourage large-scale survey research in the field of software engineering, and to provide practically useful advice for implementing such projects.
+ER  - 
+
+TY  - CONF
+TI  - An Ontology for Task Allocation to Teams in Distributed Software Development
+T2  - 2013 IEEE 8th International Conference on Global Software Engineering
+SP  - 21
+EP  - 30
+AU  - A. B. Marques
+AU  - J. R. Carvalho
+AU  - R. Rodrigues
+AU  - T. Conte
+AU  - R. Prikladnicki
+AU  - S. Marczak
+PY  - 2013
+KW  - Resource management
+KW  - Ontologies
+KW  - Software
+KW  - Proposals
+KW  - Systematics
+KW  - Planning
+KW  - Analytical models
+KW  - Distributed software development
+KW  - Task allocation
+KW  - Domain Ontology
+DO  - 10.1109/ICGSE.2013.12
+JO  - 2013 IEEE 8th International Conference on Global Software Engineering
+IS  - 
+SN  - 2329-6313
+VO  - 
+VL  - 
+JA  - 2013 IEEE 8th International Conference on Global Software Engineering
+Y1  - 26-29 Aug. 2013
+AB  - An adequate task allocation plan is an effective strategy to reduce collaboration issues in distributed software development. Practitioners adopt distinct processes to allocate tasks as well as diverse labels for the same activities and artifacts. This diversity is also found in literature. Task allocation proposals consider different elements and use distinct names for the same concepts. The lack of a standardized vocabulary and of an understanding of the elements involved impairs knowledge acquisition and sharing. Our paper presents a domain ontology to represent concepts related to task allocation in distributed teams. The ontology was defined based on a literature systematic mapping and on the opinion of experts. Preliminary evaluation suggests that the relationships among concepts are valid in real projects. The ontology brings awareness to managers regarding the factors related to task allocation planning and provides researchers with a framework to define processes and design tools to support such activity.
+ER  - 
+
+TY  - JOUR
+TI  - Information System Development by Using Agile Teamwork and Service-Learning
+T2  - IEEE Transactions on Education
+SP  - 431
+EP  - 441
+AU  - V. Duarte
+AU  - M. Cleveland-Slimming
+AU  - C. Vidal
+AU  - S. Contreras
+PY  - 2023
+KW  - Education
+KW  - Teamwork
+KW  - Organizations
+KW  - Task analysis
+KW  - Information systems
+KW  - Software
+KW  - Pandemics
+KW  - Agile
+KW  - EduScrum
+KW  - information system
+KW  - Service-Learning
+DO  - 10.1109/TE.2023.3310243
+JO  - IEEE Transactions on Education
+IS  - 5
+SN  - 1557-9638
+VO  - 66
+VL  - 66
+JA  - IEEE Transactions on Education
+Y1  - Oct. 2023
+AB  - Contribution: This is one of the first studies that evaluated the combination of an Agile framework (i.e., Scrum) along with the Service-Learning methodologies applied to education settlement. Another tool that would help improve educational delivery quality is the Service-Learning methodology that enables students to experience hands-on learning by working with real-life cases and firms. Background: The COVID-19 pandemic has become a significant challenge in many areas, and education has not been an exception. Most educational institutions have moved from traditional brick-and-mortar to online or hybrid modern settings. However, teachers and students were not prepared for that significant movement, uncertain about how to deliver and receive it, respectively. Educational institutions faced issues developing competencies with teachers into students effectively. Research Questions: The research question is whether the application of the Agile and Service-Learning methodologies in a software engineering-related course of the “Ingeniería en Información y Control de Gestión” major at the Universidad Catolica del Norte in Chile would make a positive impact in both students and partners. Methodology: A mixed-methods approach with quantitative and qualitative analysis was used to understand and evaluate the underlying situation and outcomes. Findings: Our findings show that this setup of Service-Learning and agile framework increased teamwork, time management, and overall work satisfaction through a case study conducted in the course. Students positively evaluated the setting of goal expectations with community partners (i.e., an SME) and other critical learning aspects. Also, the community partners were more satisfied with the product delivery.
+ER  - 
+
+TY  - CONF
+TI  - Vibe Coding: A Multivocal Systematic Mapping Study
+T2  - 2025 IEEE/ACIS 29th International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)
+SP  - 266
+EP  - 273
+AU  - N. Beaulieu
+AU  - S. Dascalu
+AU  - E. Hand
+PY  - 2025
+KW  - Systematics
+KW  - Codes
+KW  - Taxonomy
+KW  - Collaboration
+KW  - Encoding
+KW  - Cultural differences
+KW  - Artificial intelligence
+KW  - Software engineering
+KW  - Software development management
+KW  - Systematic literature review
+KW  - vibe coding
+KW  - software engineering
+KW  - multivocal mapping study
+DO  - 10.1109/SNPD65828.2025.11254176
+JO  - 2025 IEEE/ACIS 29th International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)
+IS  - 
+SN  - 2693-8421
+VO  - 
+VL  - 
+JA  - 2025 IEEE/ACIS 29th International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)
+Y1  - 25-27 June 2025
+AB  - Vibe coding is an emergent, intuitive, and expressive approach to software development and engineering. Though not yet formally defined, the concept blends AI-assisted tooling, human-AI co-creation, and developer-centered aesthetics and intuition. The concept is the focus of blogs, essays, and practitioner-generated content. Few scholarly publications directly address the concept, although many engage with its adjacent practices and conceptual foundations.This study synthesizes and maps the current state of literature, discussing vibe coding and related topics to identify themes, publication trends, and future research opportunities. Drawing on eight seed publications, which yielded a total of 54 screened publications, including 30 grey literature sources and 24 peer-reviewed articles, this multivocal systematic mapping study employs structured rationale codes, rigorous screening, and established guidance for incorporating practitioner literature.Our analysis identified four primary themes: tooling impact, developer experience, human-AI collaboration, and cultural and organizational support and change. We present a catalog of publications that advance the understanding of vibe coding, a mapping of emergent themes, and a foundation for future research and design considerations related to human-AI co-creative development.
+ER  - 
+
+TY  - CONF
+TI  - Improving Learning Outcomes through Systematic Group Reformation - The Role of Skills and Personality in Software Engineering Education
+T2  - 2016 IEEE/ACM Cooperative and Human Aspects of Software Engineering (CHASE)
+SP  - 97
+EP  - 103
+AU  - A. Mujkanovic
+AU  - A. Bollin
+PY  - 2016
+KW  - Software engineering
+KW  - Education
+KW  - Context
+KW  - Systematics
+KW  - Business
+KW  - Collaborative work
+KW  - Correlation
+KW  - Group Formation
+KW  - Learning Outcomes
+KW  - Individual Performance
+KW  - Software Engineering Education
+DO  - 
+JO  - 2016 IEEE/ACM Cooperative and Human Aspects of Software Engineering (CHASE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2016 IEEE/ACM Cooperative and Human Aspects of Software Engineering (CHASE)
+Y1  - 16-16 May 2016
+AB  - Group or team formation has been a well-studied field in numerous contexts, such as business teams, project teams, and educational teams. There has, however, been little consideration of how groups or particularly project teams might have to be reorganized during a lecture in order to yield an optimal learning outcome. Empirical studies show that the outcome of groups will be affected by a number of factors, including the individual behavior of each group member, their skills and inclinations. In this research, the authors aim at finding correlations between the individual characteristics and learning outcomes during a running lecture so that teaching and learning can be improved. A study has been carried out that involved software engineering students over the past three years. The results show an improvement in the learning outcomes for groups that were systematically formed, which, for future settings, could enable educators as well as project leaders to systematically form groups and improve the outcomes of these groups in various domains.
+ER  - 
+
+TY  - CONF
+TI  - Understanding and Enhancing Issue Prioritization in GitHub
+T2  - 2023 38th IEEE/ACM International Conference on Automated Software Engineering (ASE)
+SP  - 813
+EP  - 824
+AU  - Y. He
+AU  - W. Yang
+AU  - M. Pan
+AU  - Y. Hussain
+AU  - Y. Zhou
+PY  - 2023
+KW  - Software algorithms
+KW  - Collaboration
+KW  - Forestry
+KW  - Open source software
+KW  - Software development management
+KW  - Software engineering
+KW  - GitHub
+KW  - issue tracking
+KW  - issue prioritization
+DO  - 10.1109/ASE56229.2023.00044
+JO  - 2023 38th IEEE/ACM International Conference on Automated Software Engineering (ASE)
+IS  - 
+SN  - 2643-1572
+VO  - 
+VL  - 
+JA  - 2023 38th IEEE/ACM International Conference on Automated Software Engineering (ASE)
+Y1  - 11-15 Sept. 2023
+AB  - GitHub has become a prominent platform for open source software development, facilitating collaboration and communication among a diverse group of contributors. Efficient issue tracking is a crucial aspect of managing projects on GitHub, and labels serve as one of the primary mechanisms for issue prioritization, while various other issue features are also utilized by issue handlers for the same purpose. However, in large projects, prioritizing issues remains a challenge, and the efficacy of using labels or other issue features for prioritization is not well understood. To address this knowledge gap, we conduct a comprehensive empirical study that investigates the role of labels in GitHub issue prioritization, examines the influence of various issue features on prioritization, and assesses the performance of different ranking algorithms based on these impactful features. Our study, conducted on a dataset comprising data from over 1.5 million issues across diverse GitHub projects, provides valuable insights for issue handling in open source platforms and offers guidance for future research in this domain. Specifically, the study reveals the limited effectiveness of labels in issue prioritization, highlights the significance of certain issue features in the prioritization process, and compares the performance of various ranking algorithms for issue prioritization to support issue handlers.
+ER  - 
+
+TY  - CONF
+TI  - Free/Open Source Software projects as early MOOCs
+T2  - 2014 IEEE Global Engineering Education Conference (EDUCON)
+SP  - 878
+EP  - 883
+AU  - G. Robles
+AU  - H. Plaza
+AU  - J. M. Gonzalez-Barahona
+PY  - 2014
+KW  - Cultural differences
+KW  - Engineering education
+KW  - Conferences
+KW  - free software
+KW  - MOOCs
+KW  - open source
+KW  - education
+KW  - e-learning
+DO  - 10.1109/EDUCON.2014.6826200
+JO  - 2014 IEEE Global Engineering Education Conference (EDUCON)
+IS  - 
+SN  - 2165-9567
+VO  - 
+VL  - 
+JA  - 2014 IEEE Global Engineering Education Conference (EDUCON)
+Y1  - 3-5 April 2014
+AB  - This paper presents Free/Libre/Open Source Software (FLOSS) Projects as early Massive Online Open Courses (MOOCs). Being software development a process where learning and collaboration is of major importance, FLOSS projects have in common many characteristics with MOOCs. This is because many FLOSS projects (such as Linux, Apache, GNOME or KDE, among others) are massive, they are open to anyone to participate, and are driven mainly by telematic means. We therefore present the research literature that has studied FLOSS projects from points of view that are close to learning and discuss how the FLOSS community has approached many of the issues related to acquiring knowledge and skills over the Internet and compare them to how currently MOOCs, both xMOOCs and cMOOCs, address these situations.
+ER  - 
+
+TY  - CONF
+TI  - Accessibility of UI Frameworks and Libraries for Programmers with Visual Impairments
+T2  - 2022 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC)
+SP  - 1
+EP  - 10
+AU  - M. Pandey
+AU  - S. Bondre
+AU  - S. O’Modhrain
+AU  - S. Oney
+PY  - 2022
+KW  - Human computer interaction
+KW  - Visualization
+KW  - Visual impairment
+KW  - Collaboration
+KW  - Documentation
+KW  - Debugging
+KW  - Programming
+KW  - accessibility
+KW  - programming
+KW  - user-interface development
+KW  - programming tools
+KW  - UI frameworks
+DO  - 10.1109/VL/HCC53370.2022.9833098
+JO  - 2022 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC)
+IS  - 
+SN  - 1943-6106
+VO  - 
+VL  - 
+JA  - 2022 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC)
+Y1  - 12-16 Sept. 2022
+AB  - The availability of numerous UI components, the promise of accessibility, and cross-platform support have made UI frameworks (e.g., Flutter, Xamarin, React Native) and libraries (e.g., wxPython) quite popular among software developers. However, their widespread use also highlights the need to understand the experiences of programmers with visual impairments with them. We adopted a mixed-methods design comprising two studies to understand the accessibility and challenges of developing interfaces with UI frameworks and libraries. In Study 1, we analyzed 96 randomly-sampled archived threads of Program-L, a mailing list primarily comprising programmers with visual impairments. In Study 2, we interviewed 18 programmers with visual impairments to confirm the findings from Study 1 and gain a deeper understanding of their motivations and experiences in using UI frameworks. Our participants considered UI development essential to their programming responsibilities and sought to acquire relevant skills and expertise. However, accessibility barriers in programming tools and UI frameworks complicated the processes of writing UI code, debugging, testing, and collaborating with sighted colleagues. Our paper concludes with recommendations grounded in empirical findings to improve the accessibility of frameworks and libraries.
+ER  - 
+
+TY  - CONF
+TI  - Why Do Developers Engage with ChatGPT in Issue-Tracker? Investigating Usage and Reliance on ChatGPT-Generated Code
+T2  - 2025 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)
+SP  - 68
+EP  - 79
+AU  - J. K. Das
+AU  - S. Mondal
+AU  - C. K. Roy
+PY  - 2025
+KW  - Analytical models
+KW  - Codes
+KW  - Data analysis
+KW  - Automation
+KW  - Collaboration
+KW  - Oral communication
+KW  - Debugging
+KW  - Chatbots
+KW  - Software development management
+KW  - Testing
+KW  - ChatGPT
+KW  - Issue Tracker
+KW  - Dev-GPT Conversation
+KW  - Code Reliance
+DO  - 10.1109/SANER64311.2025.00015
+JO  - 2025 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)
+IS  - 
+SN  - 2640-7574
+VO  - 
+VL  - 
+JA  - 2025 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)
+Y1  - 4-7 March 2025
+AB  - Large language models (LLMs) like ChatGPT have shown the potential to assist developers with coding and debugging tasks. However, their role in collaborative issue resolution is underexplored. In this study, we analyzed 1,152 Developer-ChatGPT conversations across 1,012 issues in GitHub to examine the diverse usage of ChatGPT and reliance on its generated code. Our contributions are fourfold. First, we manually analyzed 289 conversations to understand ChatGPT's usage in the GitHub Issues. Our analysis revealed that ChatGPT is primarily utilized for ideation, whereas its usage for validation (e.g., code documentation accuracy) is minimal. Second, we applied BERTopic modeling to identify key areas of engagement on the entire dataset. We found that backend issues (e.g., API management) dominate conversations, while testing is surprisingly less covered. Third, we utilized the CPD clone detection tool to check if the code generated by ChatGPT was used to address issues. Our findings revealed that ChatGPT-generated code was used as-is to resolve only 5.83% of the issues. Fourth, we estimated sentiment using a RoBERTa-based sentiment analysis model to determine developers' satisfaction with different usages and engagement areas. We found positive sentiment (i.e., high satisfaction) about using ChatGPT for refactoring and addressing data analytics (e.g., categorizing table data) issues. On the contrary, we observed negative sentiment when using ChatGPT to debug issues and address automation tasks (e.g., GUI interactions). Our findings show the unmet needs and growing dissatisfaction among developers. Researchers and ChatGPT developers should focus on developing task-specific solutions that help resolve diverse issues, improving user satisfaction and problem-solving efficiency in software development.
+ER  - 
+
+TY  - CONF
+TI  - Detection of conflicting functional requirements in a use case-driven approach
+T2  - Proceedings of the 24th International Conference on Software Engineering. ICSE 2002
+SP  - 105
+EP  - 115
+AU  - J. H. Hausmann
+AU  - R. Heckel
+AU  - G. Taentzer
+PY  - 2002
+KW  - Object oriented modeling
+KW  - Unified modeling language
+KW  - Logic
+KW  - Software systems
+KW  - Programming profession
+KW  - Phase detection
+KW  - Software standards
+KW  - Standards development
+KW  - Terminology
+KW  - Permission
+DO  - 10.1145/581352.581355
+JO  - Proceedings of the 24th International Conference on Software Engineering. ICSE 2002
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - Proceedings of the 24th International Conference on Software Engineering. ICSE 2002
+Y1  - 25-25 May 2002
+AB  - In object-oriented software development, requirements of different stakeholders are often manifested in use case models which complement the static domain model by dynamic and functional requirements. In the course of development, these requirements are analyzed and integrated to produce a consistent overall requirements specification. Iterations of the model may be triggered by conflicts between requirements of different parties. However, due to the diversity, incompleteness, and informal nature, in particular of functional and dynamic requirements, such conflicts are difficult to find. Formal approaches to requirements engineering, often based on logic ' attack these problems, but require highly specialized experts to write and reason about such specifications. We propose a formal interpretation of use case models consisting of UML use case, activity, and collaboration diagrams. The formalization, which is based on concepts from the theory of graph transformation, allows to make precise the notions of conflict and dependency between functional requirements expressed by different use cases. Then, use case models can be statically analyzed, and conflicts or dependencies detected by the analysis can be communicated to the modeler by annotating the model. An implementation of the static analysis within a graph transformation tool is presented.
+ER  - 
+
+TY  - JOUR
+TI  - Resource Choreography in Cyber-Physical-Social Systems: Representation, Modeling and Execution
+T2  - IEEE Transactions on Services Computing
+SP  - 550
+EP  - 563
+AU  - F. He
+AU  - L. Shen
+AU  - X. Peng
+PY  - 2023
+KW  - Software
+KW  - Collaboration
+KW  - Computer architecture
+KW  - Microservice architectures
+KW  - Motion pictures
+KW  - Medical services
+KW  - Couplings
+KW  - Cyber-physical-social
+KW  - modeling
+KW  - execution
+KW  - microservice
+DO  - 10.1109/TSC.2021.3138637
+JO  - IEEE Transactions on Services Computing
+IS  - 1
+SN  - 1939-1374
+VO  - 16
+VL  - 16
+JA  - IEEE Transactions on Services Computing
+Y1  - 1 Jan.-Feb. 2023
+AB  - Myriad of heterogeneous resources are widely distributed in the cyber, physical and social spaces. These resources are integrated by software to form diverse Cyber-Physical-Social Systems (CPSSs). Among them, the CPSSs in the form of resource choreography is receiving more attention. Traditional software development methods may not be suitable for constructing and executing CPSS applications (CPSS-Apps) with the characteristics of loosely-coupled resource collaboration and spatial-temporal constraints sensitive. In this article we propose a comprehensive framework to support resource choreography from the perspectives of representation, modeling and execution. In the framework, a CPSS-App is represented by an application model conforming to a meta-model. An application model is generated by a multi-scene storyboard modeling tool. The model is further used to customize the capability units acting as the abstract unit of the resources providing the same service. An architecture following the microservice style is applied to achieve the choreography of the capability units by asynchronous message communication while a resource is determined by application-level service discovery. The framework is evaluated through a human experiment. The results show that the application construction and execution by the framework is feasible. The modeling tool is usable and the execution architecture is scalable in different environment settings.
+ER  - 
+
+TY  - CONF
+TI  - Support for systems development in mobile devices used in Emergency Management
+T2  - Proceedings of the 2012 IEEE 16th International Conference on Computer Supported Cooperative Work in Design (CSCWD)
+SP  - 200
+EP  - 206
+AU  - F. C. S. Araujo
+AU  - M. R. S. Borges
+PY  - 2012
+KW  - Emergency services
+KW  - Emergency Management
+KW  - Emergency Response
+KW  - Mobile Devices
+DO  - 10.1109/CSCWD.2012.6221819
+JO  - Proceedings of the 2012 IEEE 16th International Conference on Computer Supported Cooperative Work in Design (CSCWD)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - Proceedings of the 2012 IEEE 16th International Conference on Computer Supported Cooperative Work in Design (CSCWD)
+Y1  - 23-25 May 2012
+AB  - Many mobile applications are developed every day. One important application domain is the Emergency Management. The use of mobile devices by emergency teams can play an important role during the response phase, where fast actions are essential. Applications in this domain can use mobile devices to support awareness, communication, coordination and collaboration, the four pillars of team work. In many cases, however, mobile devices are introduced only in substitution of radio communication. To enhance the use of mobile devices in emergency management a framework is needed to ensure that communication tools are built with the essential features for effective communication between teams and skilled emergency response. The goal of this paper is to assist software developers in dealing with communication problems in the development of mobile applications to support the emergency response.
+ER  - 
+
+TY  - CONF
+TI  - ClauseBench: Enhancing Software License Analysis with Clause-Level Benchmarking
+T2  - 2025 IEEE/ACM 47th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+SP  - 255
+EP  - 266
+AU  - Q. Ke
+AU  - X. Hou
+AU  - Y. Zhao
+AU  - H. Wang
+PY  - 2025
+KW  - Solid modeling
+KW  - Accuracy
+KW  - Law
+KW  - Licenses
+KW  - Benchmark testing
+KW  - Solids
+KW  - Complexity theory
+KW  - Software reliability
+KW  - Prompt engineering
+KW  - Standards
+DO  - 10.1109/ICSE-Companion66252.2025.00080
+JO  - 2025 IEEE/ACM 47th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+IS  - 
+SN  - 2574-1934
+VO  - 
+VL  - 
+JA  - 2025 IEEE/ACM 47th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)
+Y1  - 27 April-3 May 2025
+AB  - Open-source software (OSS) has revolutionized modern software development by fostering collaboration across diverse teams. However, as OSS projects grow in size and complexity, managing license compliance has become increasingly challenging. A critical issue lies in accurately recognizing and interpreting the varied clauses within OSS licenses, particularly when multiple licenses coexist, each with distinct permissions, obligations, and restrictions. Traditional license analysis tools, often rule-based, struggle to identify nuanced conflicts between license clauses, leading to potential compliance risks. In response to these challenges, this paper presents a fine-grained, high- quality dataset of 634 SPDX-certified licenses, annotated with 3,396 individual clauses across 14 categories. Each clause has been meticulously reviewed and validated using model-assisted checks to ensure accuracy, providing a solid foundation for detailed clause-level analysis. To improve clause recognition and conflict detection, we introduce Clausebench,a benchmarking framework that leverages large language models (LLMs) to detect and interpret license clauses with high precision. Clausebenchimproves detection accuracy by 50% compared to traditional document-level methods and significantly reduces hallucination rates by focusing on individual clauses, where precise distinctions in legal language are crucial. We also implemented a contextual prompt engineering strategy to optimize model performance, achieving 90% accuracy in clause identification. Our work sets a new standard for automated license conflict detection in OSS, demonstrating the potential of LLMs to manage the complexities of legal text interpretation. This work advances the license analysis field and opens the door to future research on integrating LLMs with OSS compliance tools.
+ER  - 
+
+TY  - JOUR
+TI  - A point of contact between computer science and molecular biology
+T2  - IEEE Computational Science and Engineering
+SP  - 69
+EP  - 78
+AU  - W. Miller
+AU  - S. Schwartz
+AU  - R. C. Hardison
+PY  - 1994
+KW  - Computer science
+KW  - Sequences
+KW  - Biology computing
+KW  - DNA
+KW  - Computational biology
+KW  - Information retrieval
+KW  - Joining processes
+KW  - Libraries
+KW  - Organizing
+KW  - Databases
+DO  - 10.1109/99.295375
+JO  - IEEE Computational Science and Engineering
+IS  - 1
+SN  - 1558-190X
+VO  - 1
+VL  - 1
+JA  - IEEE Computational Science and Engineering
+Y1  - Spring 1994
+AB  - Molecular biology is rapidly becoming a data-rich science with extensive computational needs. The sheer volume of data poses a serious challenge in storing and retrieving biological information, and the rate of growth is exponential. Linking the heterogeneous data libraries of molecular biology, organizing its diverse and interrelated data sets, and developing effective query options for its databases are all areas for cross-fertilization between molecular biology and computer science. However, even the apparently simple task of analyzing a single sequence of DNA requires complex collaboration. For several years, we have been developing a computer toolkit for analyzing DNA sequences. The biology of gene regulation in mammals has driven the design of the sequence comparison toolkit to emphasize space-efficient algorithms with a high degree of sensitivity and has profoundly affected choice of tools and the development of algorithms. We sketch the biology of this class of problem and show how it specifically drives the software development. The main components of this toolkit are outlined.<>
+ER  - 
+
+TY  - CONF
+TI  - Business Process Management in Digital and Software Ecosystems: A Systematic Mapping Study
+T2  - 2020 IEEE International Conference on Software Architecture Companion (ICSA-C)
+SP  - 226
+EP  - 233
+AU  - A. T. Q. Afonso
+AU  - L. V. Chueri
+AU  - R. P. d. Santos
+PY  - 2020
+KW  - Process control
+KW  - Ecosystems
+KW  - Software
+KW  - Business process management
+KW  - Conferences
+KW  - Software architecture
+KW  - Digital Ecosystem
+KW  - Software Ecosystem
+KW  - Business Process Management
+KW  - Systematic Mapping Study
+DO  - 10.1109/ICSA-C50368.2020.00046
+JO  - 2020 IEEE International Conference on Software Architecture Companion (ICSA-C)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2020 IEEE International Conference on Software Architecture Companion (ICSA-C)
+Y1  - 16-20 March 2020
+AB  - Modern companies need to revisit and constantly improve their business practices in order to remain profitable in the light of the global competition. Digital Ecosystems (DE) have emerged as an innovative approach to business because they transcend traditional collaborative environments towards an interactive digital environment with the intensive participation of diverse external actors. However, adjusting the existing business processes to the digital environment is not simple, especially taking into account the culture of the DE actors and the characteristics of such environment. The same issue applies when the ecosystem is focused on software development as investigated in a Software Ecosystem (SECO). In this context, this study aims to understand how the management of traditional business processes can be applied into DE or SECO management. To this end, a systematic mapping study regarding business process management in DE and SECO is presented. This study is important since it helps researchers and practitioners to understand how these processes can provide inputs for modeling relationships among the DE actors, besides providing support to ecosystem managers. The study confirms that the use of business process management techniques or methods as a support for DE or SECO managers or developers is an emergent field.
+ER  - 
+
+TY  - CONF
+TI  - Pre-Interview Reviewer Using Natural Language Processing for Software Engineers in The IT Industry : Pre-interview reviewer
+T2  - 2022 4th International Conference on Advances in Computing, Communication Control and Networking (ICAC3N)
+SP  - 2300
+EP  - 2305
+AU  - S. M. A. M
+AU  - S. M. Samarasinghe
+AU  - D. Tharinda
+AU  - G. D. C
+AU  - A. Gamage
+PY  - 2022
+KW  - Training
+KW  - Software algorithms
+KW  - Resumes
+KW  - Companies
+KW  - Software
+KW  - Teamwork
+KW  - Interviews
+KW  - NLTK
+KW  - Spacy
+KW  - Job interview
+KW  - Finding Job
+KW  - Human resource
+KW  - Text Classification
+DO  - 10.1109/ICAC3N56670.2022.10074186
+JO  - 2022 4th International Conference on Advances in Computing, Communication Control and Networking (ICAC3N)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2022 4th International Conference on Advances in Computing, Communication Control and Networking (ICAC3N)
+Y1  - 16-17 Dec. 2022
+AB  - The internet use to look for work has increased dramatically in recent years, and the number of job applicants has also increased. Numerous conventional websites promote online job postings using graphical and writeable ways. But the respective websites do not support HR (Human resources) in selecting the most suitable person from the candidates applying for the individual jobs. So, The HR department, faced with a large pool of applicants, faces the task of selecting the best one. To address this problem, we've developed a new web tool called "Pre-interview reviewer" that can be used by any company in the IT sector to quickly and easily narrow down the pool of applicants for software engineering roles. We use various methods to narrow down the pool of potential hires. We are training an algorithm to identify the best candidates by assessing the Curriculum Vitae (CV), providing selected questionaries relevant to the HR-provided job description requirement, and using leadership and teamwork skills to analyze questions. Using this system, the companies can utilize the pre-interview sections. Then time consummation will happen. Here, we take a natural language processing-based approach to creating a web app and web-dev languages, among others. In the end, this approach is meant to take advantage of the intricate nature of company recruitment.
+ER  - 
+
+TY  - CONF
+TI  - Self-learning Model for Node.js-based Backend Web Programming Featuring Automatic Source Code Verification
+T2  - 2024 IEEE International Symposium on Consumer Technology (ISCT)
+SP  - 119
+EP  - 125
+AU  - Y. W. Syaifudin
+AU  - T. Fatmawati
+AU  - P. Y. Saputra
+AU  - N. Funabiki
+AU  - O. A. -R. T. G. Al-Maktary
+AU  - I. Siradjuddin
+PY  - 2024
+KW  - Codes
+KW  - Source coding
+KW  - Games
+KW  - Programming
+KW  - Software
+KW  - Real-time systems
+KW  - Servers
+KW  - Reliability
+KW  - Iterative methods
+KW  - Testing
+KW  - self-learning
+KW  - code verification
+KW  - web programming
+KW  - Node.js
+KW  - automated testing
+KW  - test-driven development
+DO  - 10.1109/ISCT62336.2024.10791099
+JO  - 2024 IEEE International Symposium on Consumer Technology (ISCT)
+IS  - 
+SN  - 2159-1423
+VO  - 
+VL  - 
+JA  - 2024 IEEE International Symposium on Consumer Technology (ISCT)
+Y1  - 13-16 Aug. 2024
+AB  - The significance of web applications has grown immensely due to the widespread availability of the internet and their extensive usage across various devices. Currently, Node.js emerged as the most extensively embraced web framework among software developers worldwide. As a result, there is a high demand for skilled web programmers capable of developing Node.js-based web applications. Node.js allows web application development using JavaScript on the server side, making it suitable for real-time applications like collaborative tools, online games, and chat applications. This paper presents a self-learning model for Node.js-based web programming that incorporates test-driven development (TDD), leveraging automated testing with Jest and Supertest for code verification. The Basic Web Interface topic within this model requires students to create web elements like headers and paragraphs for personal information display, accompanied by test codes for step-by-step source code verification. Evaluation results from 40 first-year university students indicate successful completion of assignments within varying timeframes and positive feedback on the learning model's effectiveness.
+ER  - 
+
+TY  - CONF
+TI  - ConSum4DCR: A Q&A Knowledge Extraction Method for Developer Chatroom Environments
+T2  - 2025 IEEE 33rd International Requirements Engineering Conference Workshops (REW)
+SP  - 141
+EP  - 148
+AU  - Y. Jin
+AU  - Y. Wang
+AU  - Q. Huang
+AU  - L. Bao
+AU  - S. Zhou
+AU  - B. Jiang
+PY  - 2025
+KW  - Codes
+KW  - Text categorization
+KW  - Semantics
+KW  - Text summarization
+KW  - Oral communication
+KW  - Information retrieval
+KW  - Vectors
+KW  - Data mining
+KW  - Vehicle dynamics
+KW  - Message systems
+KW  - Q&A knowledge extraction
+KW  - developer chatroom
+KW  - text summarization
+KW  - text classification
+DO  - 10.1109/REW66121.2025.00023
+JO  - 2025 IEEE 33rd International Requirements Engineering Conference Workshops (REW)
+IS  - 
+SN  - 2770-6834
+VO  - 
+VL  - 
+JA  - 2025 IEEE 33rd International Requirements Engineering Conference Workshops (REW)
+Y1  - 1-5 Sept. 2025
+AB  - This paper presents a Q&A knowledge extraction method for developer chatroom environments by summarizing their conversations — ConSum4DCR. In the era of AI, the Internet of Things, and cyber-physical systems, software runtime environments have become increasingly diverse and rapidly evolving. As a critical component of collaborative software development, developer chatrooms exhibit dynamic and multifaceted characteristics (e.g., Q&A patterns in technical discussions, integration with external services such as code snippets or links), which drive developers’ demand for efficient information retrieval. To address the unique nature of conversation texts in developer chatrooms, ConSum4DCR employs an extractive text summarization approach. It segments content into paragraphs at the conversation thread level, applies a topic disentanglement algorithm to handle topic shifts, and uses heuristic rules to prune and merge conversation content to form concise conversation summaries. The paper also proposes experiments to evaluate the effectiveness and readability of the summaries. It assesses summary quality based on the performance of automatic text classifiers and engages developers to read the summaries and complete classification tasks, verifying the extent to which the summaries preserve environmental semantics and enhance comprehensibility. Results show that the method performs excellently in terms of both effectiveness and readability.
+ER  - 
+
+TY  - JOUR
+TI  - Surviving global software development
+T2  - IEEE Software
+SP  - 62
+EP  - 69
+AU  - C. Ebert
+AU  - P. De Neve
+PY  - 2001
+KW  - Programming
+KW  - Costs
+KW  - Research and development
+KW  - Product development
+KW  - Productivity
+KW  - ISO standards
+KW  - Coordinate measuring machines
+KW  - Best practices
+KW  - Teamwork
+KW  - Europe
+DO  - 10.1109/52.914748
+JO  - IEEE Software
+IS  - 2
+SN  - 1937-4194
+VO  - 18
+VL  - 18
+JA  - IEEE Software
+Y1  - March-April 2001
+AB  - Software development involves teamwork and a lot of communication. It seems rational to put all your engineers in one place, encourage them to share objectives, and let the project run. Why use distributed sites when it's easier to work in one location without the overhead of remote communication and planning? How is it possible to survive (and succeed with) globally dispersed projects? Working in a global context has its advantages, but it also has drawbacks. On the plus side, you gain time-zone effectiveness and reduced cost in various countries. However, working on a globally distributed project means operating costs for planning and managing people, along with language and cultural barriers. It also creates jealousy as the more expensive engineers (who are afraid of losing their jobs) are forced to train their much cheaper counterparts. In this case study, we try to summarize experiences and share best practices from projects of different types and sizes that involve several locations on different continents and in many cultures.
+ER  - 
+
+TY  - CONF
+TI  - Interactive displays for command and control
+T2  - 2000 IEEE Aerospace Conference. Proceedings (Cat. No.00TH8484)
+SP  - 341
+EP  - 351 vol.2
+AU  - P. A. Jedrysik
+AU  - J. A. Moore
+AU  - T. A. Stedman
+AU  - R. H. Sweed
+PY  - 2000
+KW  - Command and control systems
+KW  - Large screen displays
+KW  - Computer displays
+KW  - Laboratories
+KW  - Tiles
+KW  - Human computer interaction
+KW  - Space technology
+KW  - Speech recognition
+KW  - Brightness
+KW  - Force sensors
+DO  - 10.1109/AERO.2000.878241
+JO  - 2000 IEEE Aerospace Conference. Proceedings (Cat. No.00TH8484)
+IS  - 
+SN  - 1095-323X
+VO  - 2
+VL  - 2
+JA  - 2000 IEEE Aerospace Conference. Proceedings (Cat. No.00TH8484)
+Y1  - 25-25 March 2000
+AB  - The increasingly complex battlefield environment drives the requirement for the presentation and interactive control of the endless stream of information arriving from a diverse collection of sensors deployed on a variety of platforms. Without the benefit of extensive data fusion and correlation to present a true picture of the battlespace from all information sources, the situational awareness picture is, at best, fragmented. Collaboration and interaction is also needed for operators within a control center and among remote geographic locations. The need to display and manipulate real-time multimedia data in a battlefield operations control center is critical to the Joint Commander directing air, land, naval and space assets. The Interactive DataWall being developed by the Advanced Displays and Intelligent Interfaces (ADII) technology team of the Information Directorate of the Air Force Research Laboratory (AFRWIF) in Rome, New York is a strong contender for solving the information management problems facing the 21/sup st/ century military commander. It provides an ultra high-resolution large screen display with multi-modal, wireless interaction. Commercial off-the-shelf technology has been combined with specialized hardware and software developed in-house to provide a unique capability for multimedia data display and control.
+ER  - 
+
+TY  - JOUR
+TI  - Research Software Engineering at Oak Ridge National Laboratory
+T2  - Computing in Science & Engineering
+SP  - 14
+EP  - 23
+AU  - A. Malviya-Thakur
+AU  - D. E. Bernholdt
+AU  - W. F. Godoy
+AU  - G. R. Watson
+AU  - M. Doucet
+AU  - M. A. Coletti
+AU  - D. M. Rogers
+AU  - M. McDonnell
+AU  - J. J. Billings
+AU  - B. Maccabe
+PY  - 2022
+KW  - Laboratories
+KW  - Software engineering
+KW  - Stakeholders
+KW  - Pragmatics
+KW  - Research and development
+KW  - Engineering profession
+KW  - Personnel
+KW  - Collaboration
+DO  - 10.1109/MCSE.2023.3260211
+JO  - Computing in Science & Engineering
+IS  - 5
+SN  - 1558-366X
+VO  - 24
+VL  - 24
+JA  - Computing in Science & Engineering
+Y1  - Sept.-Oct. 2022
+AB  - Research software engineers (RSE) play a vital role in scientific discoveries worldwide. They lead the core development of the applications, libraries, and tools that enable today’s supercomputers to process the vast volumes of data generated from the world’s most extensive and complicated scientific instruments and facilities. This article describes the mission, culture, and practices of RSE teams at Oak Ridge National Laboratory (ORNL), including their team dynamics and composition, work ethics, standard practices, and ever-evolving skill sets vital to pursuing scientific innovations and implementing novel ideas. We describe the lessons learned from specific activities that contribute to shaping the identity and growth of RSE roles at ORNL. Finally, we provide our view for the near future on effective strategies for establishing, leading, and nurturing RSE teams and building a thriving community in collaboration with science stakeholders.
+ER  - 
+
+TY  - CONF
+TI  - Socially Aware Design Workshop to Discover Socio-Technical Requirements: Planning, Execution, and Results
+T2  - 2024 IEEE Frontiers in Education Conference (FIE)
+SP  - 1
+EP  - 9
+AU  - F. B. B. Haddad
+AU  - E. M. Almeida
+AU  - C. Gimenez
+AU  - A. L'Erario
+AU  - L. M. Peres
+PY  - 2024
+KW  - Statistical analysis
+KW  - Conferences
+KW  - Prototypes
+KW  - Games
+KW  - Writing
+KW  - Semiotics
+KW  - Planning
+KW  - Information and communication technology
+KW  - Stakeholders
+KW  - Software engineering
+KW  - Socio-technical requirements
+KW  - Educational games
+KW  - Socially aware design
+KW  - Software engineering
+DO  - 10.1109/FIE61694.2024.10893051
+JO  - 2024 IEEE Frontiers in Education Conference (FIE)
+IS  - 
+SN  - 2377-634X
+VO  - 
+VL  - 
+JA  - 2024 IEEE Frontiers in Education Conference (FIE)
+Y1  - 13-16 Oct. 2024
+AB  - This innovative practice article describes how society is transforming its daily life due to advances in Information and Communication Technologies (ICT), which primarily affect how people interact and perform their functions at work, home, and even leisure time. The social impacts must be perceived before they become a problem, meaning that during the conception (design) of an Information System (IS), social, cultural, environmental, and legal aspects must be considered to define sociotechnical requirements. Traditional requirements gathering does not address the above, resulting in less inclusive and less sustainable systems that may negatively impact society. This research presents the execution of a Socially Aware Design (SAwD) workshop to uncover sociotechnical requirements for designing an interactive game aimed at teaching Software Engineering, applying techniques, and generating artifacts proposed by SAwD. Design theory addresses techniques and artifacts that contribute to IS construction, and organizational culture theory studies the behavior and values of a group of people. Planning and execution of a semi-participatory design workshop divided into three phases. The first phase uses brainstorming to build artifacts: stakeholder diagram, evaluation framework, value cake, and semiotic ladder. The second phase employs brain writing to collaboratively build the game, and the third phase uses braindrawing to prototype the game. With active participation from workshop participants, it was possible to generate all planned artifacts with content that effectively contributed to the game prototype, considering the semiotic ladder's social aspects and defined requirements. A quantitative and qualitative analysis of workshop results is presented. The number of participants, completion time, and generated requirements contributed to quantitative analysis, while observation and participant experience reporting contributed to qualitative analysis. This research contributes to the dissemination of techniques and artifacts proposed by SAwD and provides a step-by-step guide to their application in the pursuit of sociotechnical requirements, essential for the construction of inclusive, sustainable, and effective IS.
+ER  - 
+
+TY  - BOOK
+TI  - Hands-On Machine Learning with C++: Build, train, and deploy end-to-end machine learning and deep learning pipelines
+SP  - 1
+EP  - 
+AU  - Kirill Kolodiazhnyi
+PY  - 2025
+DO  - 
+PB  - Packt Publishing
+SN  - 9781805126140
+UR  - http://ieeexplore.ieee.org.ez24.periodicos.capes.gov.br/document/10949028
+AB  - Apply supervised and unsupervised machine learning algorithms using C++ libraries, such as PyTorch C++ API, Flashlight, Blaze, mlpack, and dlib using real-world examples and datasetsKey FeaturesFamiliarize yourself with data processing, performance measuring, and model selection using various C++ librariesImplement practical machine learning and deep learning techniques to build smart modelsDeploy machine learning models to work on mobile and embedded devicesPurchase of the print or Kindle book includes a free PDF eBookBook DescriptionWritten by a seasoned software engineer with several years of industry experience, this book will teach you the basics of machine learning (ML) and show you how to use C++ libraries, along with helping you create supervised and unsupervised ML models. You’ll gain hands-on experience in tuning and optimizing a model for various use cases, enabling you to efficiently select models and measure performance. The chapters cover techniques such as product recommendations, ensemble learning, anomaly detection, sentiment analysis, and object recognition using modern C++ libraries. You’ll also learn how to overcome production and deployment challenges on mobile platforms, and see how the ONNX model format can help you accomplish these tasks. This new edition has been updated with key topics such as sentiment analysis implementation using transfer learning and transformer-based models, as well as tracking and visualizing ML experiments with MLflow. An additional section shows you how to use Optuna for hyperparameter selection. The section on model deployment into mobile platform now includes a detailed explanation of real-time object detection for Android with C++. By the end of this C++ book, you’ll have real-world machine learning and C++ knowledge, as well as the skills to use C++ to build powerful ML systems.What you will learnEmploy key machine learning algorithms using various C++ librariesLoad and pre-process different data types to suitable C++ data structuresFind out how to identify the best parameters for a machine learning modelUse anomaly detection for filtering user dataApply collaborative filtering to manage dynamic user preferencesUtilize C++ libraries and APIs to manage model structures and parametersImplement C++ code for object detection using a modern neural networkWho this book is forThis book is for beginners looking to explore machine learning algorithms and techniques using C++. This book is also valuable for data analysts, scientists, and developers who want to implement machine learning models in production. Working knowledge of C++ is needed to make the most of this book.
+ER  - 
+
+TY  - JOUR
+TI  - Identifying Extract Method Refactoring Opportunities Based on Functional Relevance
+T2  - IEEE Transactions on Software Engineering
+SP  - 954
+EP  - 974
+AU  - S. Charalampidou
+AU  - A. Ampatzoglou
+AU  - A. Chatzigeorgiou
+AU  - A. Gkortzis
+AU  - P. Avgeriou
+PY  - 2017
+KW  - Measurement
+KW  - Open source software
+KW  - Mathematics
+KW  - Data mining
+KW  - Computer science
+KW  - Syntactics
+KW  - Design tools and techniques
+KW  - object-oriented programming
+KW  - metrics/measurement
+DO  - 10.1109/TSE.2016.2645572
+JO  - IEEE Transactions on Software Engineering
+IS  - 10
+SN  - 1939-3520
+VO  - 43
+VL  - 43
+JA  - IEEE Transactions on Software Engineering
+Y1  - 1 Oct. 2017
+AB  - `Extract Method' is considered one of the most frequently applied and beneficial refactorings, since the corresponding Long Method smell is among the most common and persistent ones. Although Long Method is conceptually related to the implementation of diverse functionalities within a method, until now, this relationship has not been utilized while identifying refactoring opportunities. In this paper we introduce an approach (accompanied by a tool) that aims at identifying source code chunks that collaborate to provide a specific functionality, and propose their extraction as separate methods. The accuracy of the proposed approach has been empirically validated both in an industrial and an open-source setting. In the former case, the approach was capable of identifying functionally related statements within two industrial long methods (approx. 500 LoC each), with a recall rate of 93 percent. In the latter case, based on a comparative study on open-source data, our approach ranks better compared to two well-known techniques of the literature. To assist software engineers in the prioritization of the suggested refactoring opportunities the approach ranks them based on an estimate of their fitness for extraction. The provided ranking has been validated in both settings and proved to be strongly correlated with experts' opinion.
+ER  - 
+
+TY  - CONF
+TI  - E-Government Service Management System (E-GovService) to Improve Local e-Government Using DevOps Approach
+T2  - 2023 6th International Conference on Information and Communications Technology (ICOIACT)
+SP  - 309
+EP  - 314
+AU  - M. Yusuf
+AU  - M. K. Sophan
+AU  - A. K. Darmawan
+AU  - B. D. Satoto
+AU  - A. Muntasa
+AU  - R. A. Nugroho
+PY  - 2023
+KW  - DevOps
+KW  - Information security
+KW  - Regulation
+KW  - MCDM
+KW  - Information and communication technology
+KW  - Unemployment
+KW  - Informatics
+KW  - e-Government
+KW  - Service Management System
+KW  - Devops
+KW  - Multi-Criteria Decision Making
+DO  - 10.1109/ICOIACT59844.2023.10455931
+JO  - 2023 6th International Conference on Information and Communications Technology (ICOIACT)
+IS  - 
+SN  - 2770-4661
+VO  - 
+VL  - 
+JA  - 2023 6th International Conference on Information and Communications Technology (ICOIACT)
+Y1  - 10-10 Nov. 2023
+AB  - The Electronic-Based Government System is an Indonesian government framework utilizing technology to improve governance, public services, and community participation, aiming for transparency and accountability. However, the Indonesian e-government faces complex challenges like balancing service provision, information security, integration, e-readiness, unemployment, data interchange regulation, and plastic waste management. Previous studies struggled to overcome the e-government problem, evaluating maturity, capabilities, implementation gap, and developing strategies for ICT HR competencies, but still no satisfactory result. This study aims at two things: (1) to develop an e-Government Service Management System (e-GovService) using DevOps, (2) to identify challenges and critical factors for the development of e-Government Service Management with a Multi-Criteria Decision Making (MCDM) approach. Limited research has been explored on the e-Government Service Management System in Indonesia and the benefits of DevOps in the e-Government development process, which combines traditional software engineering roles and improves communication, automation, continuous feedback, and collaboration. The results of this research are e-government challenges and critical factors that influence the e-government's successful implementation. This research contributes significantly to identifying e-Government challenges with MCDM.
+ER  - 
+
+TY  - CONF
+TI  - Agile Game Production Instruction: Integrating Agile Methodologies with Project-Based Learning in Game Development Education
+T2  - 2025 IEEE Frontiers in Education Conference (FIE)
+SP  - 1
+EP  - 8
+AU  - V. M. P. Colado
+AU  - A. Soellaart
+AU  - C. Hart
+AU  - A. Palmquist
+PY  - 2025
+KW  - Industries
+KW  - Training
+KW  - Leadership
+KW  - Technological innovation
+KW  - Computational modeling
+KW  - Games
+KW  - Production
+KW  - Planning
+KW  - Timing
+KW  - Software engineering
+KW  - Game Creation Education
+KW  - Game Development Software Engineering
+KW  - Agile Methodologies
+KW  - Project-Based Learning (PBL)
+KW  - Higher Education
+DO  - 10.1109/FIE63693.2025.11328382
+JO  - 2025 IEEE Frontiers in Education Conference (FIE)
+IS  - 
+SN  - 2377-634X
+VO  - 
+VL  - 
+JA  - 2025 IEEE Frontiers in Education Conference (FIE)
+Y1  - 2-5 Nov. 2025
+AB  - This research category full paper investigates the pedagogical integration of Game Development Software Engineering lifecycle stages and Agile methodologies within a Game Lab framework, aiming to address known limitations in project management, lifecycle awareness, and transversal competencies in game development education. Drawing on a 19-week case study involving 20 undergraduate students, the study introduces the Agile Game Production Instruction framework. This instructional model embeds GDSE phases with Agile practices such as Scrum, Kanban, and Program Increment Planning. Students were organized into specialized sub-teams and operated within a scaled production structure simulating midscale industry environments. Data collected through open-ended questionnaires and analysed using hybrid thematic and computational clustering approaches revealed that the Agile Game Production Instruction framework fostered improved planning, team coordination, and perceived learning outcomes. However, introducing professional tools and scaled collaboration introduced motivational tensions, particularly regarding perceived constraints on creative autonomy. These findings suggest that Agile Game Production Instruction provides a viable and scalable model for aligning educational practices with industry demands, contingent on appropriate scaffolding and leadership development. Limitations include the small sample size, reliance on self-reported data, and exclusion of post-production phases.
+ER  - 
+
+TY  - CONF
+TI  - The Seat Adaptation System of REFLECT Project: Implementation of a Biocybernetic Loop in an Automotive Environment
+T2  - 2012 15th Euromicro Conference on Digital System Design
+SP  - 327
+EP  - 334
+AU  - G. M. Bertolotti
+AU  - A. Cristiani
+AU  - R. Lombardi
+AU  - N. Serbedzija
+PY  - 2012
+KW  - Vehicles
+KW  - Actuators
+KW  - Roads
+KW  - Monitoring
+KW  - Acceleration
+KW  - Accelerometers
+KW  - embedded systems
+KW  - automotive
+KW  - pervasive adaptive systems
+KW  - postural comfort
+DO  - 10.1109/DSD.2012.129
+JO  - 2012 15th Euromicro Conference on Digital System Design
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2012 15th Euromicro Conference on Digital System Design
+Y1  - 5-8 Sept. 2012
+AB  - This paper gives an overview of the REsponsive FLExible Collaborating ambienT (REFLECT) project, concerning the developing of new concepts and means for pervasive-adaptive systems. Reflective approach combines different know-how in affective and physiological computing, software engineering, physics and pragmatic expertise into a unique endeavour to design and develop user-centric systems that control the specific environment and react relative to users' emotional, cognitive and physical situation. The central philosophy is to mimic the natural process of adaptation by implementing a biocybernetic loop that senses, diagnoses and analyses the user situation in a concrete settings and react accordingly. In a pervasive manner, the approach effectively brings system adaptation into real-life applications, making them sensitive and reactive to human inner states and behaviours. To show how these concepts have been put into practice, the document describes in detail how the seat adaptation system of the "REFLECTive Comfort Loop" has been developed for in an automotive environment.
+ER  - 
+
+TY  - JOUR
+TI  - Transforming Education With Large Language Models: Trends, Themes, and Untapped Potential
+T2  - IEEE Access
+SP  - 87292
+EP  - 87312
+AU  - S. -V. Oprea
+AU  - A. Bâra
+PY  - 2025
+KW  - Education
+KW  - Chatbots
+KW  - Artificial intelligence
+KW  - Bibliometrics
+KW  - Market research
+KW  - Ethics
+KW  - Collaboration
+KW  - Focusing
+KW  - Large language models
+KW  - Systematic literature review
+KW  - Large language models
+KW  - artificial intelligence
+KW  - education
+KW  - topic modeling
+DO  - 10.1109/ACCESS.2025.3570649
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 13
+VL  - 13
+JA  - IEEE Access
+Y1  - 2025
+AB  - Our research focuses on the transformative intersection of Large Language Models (LLMs) and education in the last six years (2019–2024), examining their potential to modernize educational systems and enhance learning outcomes. Leveraging a comprehensive methodological framework, we analyzed 9,598 publications from Web of Science (WoS), extracting 25,381 education-related terms and mapping academic trends across diverse research areas. Educational research involving LLMs focuses heavily on learning, research and training, with terms such as “education” (1546), “learning” (4828), “research” (4438) and “training” (327) frequently appearing in the analyzed dataset. Specific applications such as grading (121) and tutoring (82) are less emphasized, presenting potential areas for further exploration. Key elements include annual publication patterns, institutional collaborations, citation dynamics and keyword co-occurrence maps. Advanced topic modeling techniques, such as LDA, LDA-BERT and BERT-Clustering, reveal a spectrum of themes, from foundational AI concepts in education to domain-specific applications in fields like legal and financial contexts. The findings highlight major educational themes such as “AI in education”, “medical education” and “programming education”, alongside subfields like “computer science education” and “software engineering education” underscoring a strong focus on technology-driven learning.
+ER  - 
+
+TY  - CONF
+TI  - Interest-Driven Web Service Recommendation Based on MFI-7
+T2  - 2013 IEEE International Conference on Services Computing
+SP  - 438
+EP  - 445
+AU  - X. Zhang
+AU  - K. He
+AU  - C. Wang
+AU  - Z. Li
+AU  - J. Liu
+PY  - 2013
+KW  - Quality of service
+KW  - Business
+KW  - Recommender systems
+KW  - Educational institutions
+KW  - Mashups
+KW  - Computer architecture
+KW  - service recommendation
+KW  - personalization
+KW  - Web service
+KW  - user interest
+KW  - MFI-7
+DO  - 10.1109/SCC.2013.69
+JO  - 2013 IEEE International Conference on Services Computing
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2013 IEEE International Conference on Services Computing
+Y1  - 28 June-3 July 2013
+AB  - Composing and reusing services is the main advantage of Service Oriented Software Engineering (SOSE). Faced with the large amount of Web services which are available on World Wide Web, how to select and recommend suitable Web services becomes a key issue in service computing. The most popular service recommendation technique is QoS-based Collaborate Filtering (CF) with user-service QoS matrix. However, it cannot well capture the new interests of users and handle the cold start problem. In this paper we propose an interest-driven recommendation approach which leverage User Interest Profile (UIP) to represent users' interests. UIP is generated in accordance with an ISO standard named as MFI-7. The similarity between UIPs is used to produce users' nearest neighbors. The Top-K recommendations will be generated from these neighbors' mostly-used services. To show the effectiveness of our approach, a developed Web service registry and repository platform is used as a testbed to produce preliminary evaluation results.
+ER  - 
+
+TY  - CONF
+TI  - Barriers to the Adoption of Visual Knowledge Management Tools: Challenges at the Intersection of Technology, People, and Process
+T2  - 2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)
+SP  - 1683
+EP  - 1687
+AU  - S. Ryan
+PY  - 2025
+KW  - Knowledge engineering
+KW  - Economics
+KW  - Visualization
+KW  - Collaboration
+KW  - Organizations
+KW  - Knowledge management
+KW  - Complexity theory
+KW  - Cultural differences
+KW  - Systematic literature review
+KW  - Software engineering
+KW  - Visual Knowledge Management Tools
+KW  - Technology Adoption
+KW  - Barriers to Adoption
+KW  - Organizational Change
+KW  - Knowledge Engineering
+DO  - 10.1109/COMPSAC65507.2025.00227
+JO  - 2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)
+IS  - 
+SN  - 2836-3795
+VO  - 
+VL  - 
+JA  - 2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)
+Y1  - 8-11 July 2025
+AB  - Visual Knowledge Management Tools (VKMTs) have gained attention for their ability to support knowledge capture, organization, and communication in fields such as software engineering, process design, and interdisciplinary collaboration. Despite their theoretical advantages, adoption across academia and industry remains inconsistent. This paper explores the barriers hindering VKMT adoption through a systematic literature review of 38 peer-reviewed studies published between 2015 and 2024. Key challenges were identified and thematically grouped into five categories: technological, organizational, human, economic, and cultural. The findings reveal that while many barriers are common to general technology adoption, others—such as visual complexity, lack of interoperability, and visual literacy gaps—are more specific to VKMTs. To support further research and practice, we provide a descriptive summary of the literature base, outline the methodological approach, and offer a structured framework of adoption barriers. Practical recommendations are offered for stakeholders seeking to implement VKMTs, along with suggestions for future empirical work to bridge the gap between potential and application.
+ER  - 
+
+TY  - CONF
+TI  - AI-Enhanced Project Management
+T2  - 2025 9th International Conference on Computing, Communication, Control and Automation (ICCCBEA)
+SP  - 1
+EP  - 5
+AU  - P. M. Tekade
+AU  - A. Thite
+AU  - A. Parab
+AU  - A. Jakapure
+AU  - S. Gadge
+PY  - 2025
+KW  - Industries
+KW  - Technological innovation
+KW  - Automation
+KW  - Project management
+KW  - Collaboration
+KW  - Resource management
+KW  - Artificial intelligence
+KW  - Predictive analytics
+KW  - Optimization
+KW  - Software development management
+KW  - Artificial Intelligence (AI)
+KW  - Project Management
+KW  - Task Allocation
+KW  - AI-Driven Automation
+KW  - Predictive Analytics
+KW  - Large Language Models (LLMs)
+KW  - Risk Management
+KW  - Resource Allocation
+KW  - AI-Driven Decision Support
+KW  - AI in Software Development Lifecycle (SDLC)
+KW  - NLP Chatbots
+KW  - AI-Augmented Collaboration Tools
+DO  - 10.1109/ICCUBEA65967.2025.11284034
+JO  - 2025 9th International Conference on Computing, Communication, Control and Automation (ICCCBEA)
+IS  - 
+SN  - 2771-1358
+VO  - 
+VL  - 
+JA  - 2025 9th International Conference on Computing, Communication, Control and Automation (ICCCBEA)
+Y1  - 22-23 Aug. 2025
+AB  - Project management is evolving in the era of smart automation through artificial intelligence, which has streamlined the delegation process, tracking, and managing tasks. The AI technology streamlines efficiency through automated assignment of tasks to employees according to their competencies, balancing their workload, and, through predictive analytics, anticipating the challenges beforehand. These innovations are not only helping make decisions and manage risks but also making seamless collaboration possible, eliminating drudgery, and increasing rates of project completion. AI-based systems provide timely information, automatic reminders, and personalized recommendations, which allow for better execution and superior output. Despite issues of ethical considerations and integration, AI makes the Software Development Lifecycle (SDLC) considerably easier through cost reduction and minimized human errors. Involvement of AI in project management has unprecedented capacity to enhance optimization of resources, better communication, and ongoing learning, framing the future agenda of resource-aware and adaptable project deployment.
+ER  - 
+
+TY  - BOOK
+TI  - digitalSTS: A Field Guide for Science & Technology Studies
+SP  - 1
+EP  - 
+AU  - Janet Vertesi
+AU  - David Ribes
+AU  - Laura Forlano
+AU  - Alexandre Camus
+AU  - Dominique Vinck
+AU  - David Ribes
+AU  - Nerea Calvillo
+AU  - Daniela K. Rosner
+AU  - Christina Dunbar-Hester
+AU  - Xaroula (Charalampia) Kerasidou
+AU  - Luke Stark
+AU  - Stéphane Couture
+AU  - Steven J. Jackson
+AU  - Anita Say Chan
+AU  - Camilla A. Hawthorne
+AU  - Carla Ilten
+AU  - Paul-Brian McInerney
+AU  - David Nemer
+AU  - Padma Chirumamilla
+AU  - Winifred R. Poster
+AU  - Steve Sawyer
+AU  - Ingrid Erickson
+AU  - Mohammad Hossein Jarrahi
+AU  - Ranjit Singh
+AU  - Chris Hesselbein
+AU  - Jessica Price
+AU  - Michael Lynch
+AU  - Elena Parmiggiani
+AU  - Eric Monteiro
+AU  - Doris Allhutter
+AU  - Brit Ross Winthereik
+AU  - James Maguire
+AU  - Laura Watts
+AU  - Carl DiSalvo
+AU  - Janet Vertesi
+AU  - Guillaume Latzko-Toth
+AU  - Johan Söderberg
+AU  - Florence Millerand
+AU  - Steve Jones
+AU  - Nick Seaver
+AU  - Marisa Leavitt Cohn
+AU  - Yanni Loukissas
+AU  - Daniel Cardoso Llach
+AU  - Anders Kristian Munk
+AU  - Axel Meunier
+AU  - Tommaso Venturini
+AU  - Juan Salamanca
+AU  - Mathieu Jacomy
+PY  - 2019
+DO  - 
+PB  - Princeton University Press
+SN  - 9780691190600
+UR  - http://ieeexplore.ieee.org.ez24.periodicos.capes.gov.br/document/9453333
+AB  - New perspectives on digital scholarship that speak to today's computational realities Scholars across the humanities, social sciences, and information sciences are grappling with how best to study virtual environments, use computational tools in their research, and engage audiences with their results. Classic work in science and technology studies (STS) has played a central role in how these fields analyze digital technologies, but many of its key examples do not speak to today’s computational realities. This groundbreaking collection brings together a world-class group of contributors to refresh the canon for contemporary digital scholarship.In twenty-five pioneering and incisive essays, this unique digital field guide offers innovative new approaches to digital scholarship, the design of digital tools and objects, and the deployment of critically grounded technologies for analysis and discovery. Contributors cover a broad range of topics, including software development, hackathons, digitized objects, diversity in the tech sector, and distributed scientific collaborations. They discuss methodological considerations of social networks and data analysis, design projects that can translate STS concepts into durable scientific work, and much more.Featuring a concise introduction by Janet Vertesi and David Ribes and accompanied by an interactive microsite, this book provides new perspectives on digital scholarship that will shape the agenda for tomorrow’s generation of STS researchers and practitioners.
+ER  - 
+
+TY  - CONF
+TI  - The Progressive Role of Machine learning in Enhancing the Effectiveness of Digital Marketing in Emerging Economies
+T2  - 2022 2nd International Conference on Advance Computing and Innovative Technologies in Engineering (ICACITE)
+SP  - 1640
+EP  - 1645
+AU  - S. Jayashree
+AU  - N. Sidana
+AU  - L. T. Pham
+AU  - L. M. Kunju
+AU  - B. Ratnavalli
+AU  - D. Gangodkar
+PY  - 2022
+KW  - Deep learning
+KW  - Technological innovation
+KW  - Biological system modeling
+KW  - Collaboration
+KW  - Software
+KW  - Behavioral sciences
+KW  - Software measurement
+KW  - Automatic assistance
+KW  - Data Acquisition
+KW  - Data processing
+KW  - Algorithm
+KW  - Data Management
+KW  - Interpretation
+KW  - statistics
+KW  - probabilities
+KW  - data wrangling
+KW  - imputation
+KW  - supervised learning
+KW  - classification
+KW  - regression
+KW  - clustering
+KW  - digital marketing
+KW  - big data
+KW  - digital transformation
+KW  - investigation
+KW  - machine learning
+KW  - Data protection
+KW  - Security
+KW  - Conceptual
+KW  - Analysis
+DO  - 10.1109/ICACITE53722.2022.9823438
+JO  - 2022 2nd International Conference on Advance Computing and Innovative Technologies in Engineering (ICACITE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2022 2nd International Conference on Advance Computing and Innovative Technologies in Engineering (ICACITE)
+Y1  - 28-29 April 2022
+AB  - The study investigates businesses have begun by developing new business models, processes, and technology. Most others are already seeing the potential of digital revolution through bold innovation efforts. Directors play an important role in strategy formulation to enhance business outcomes and control the narrative for the future. Artificial intelligence has received little attention. Deep learning machines may propel digital advertising to new heights, with Artificial Intelligence providing all the difference. This study seeks to determine the consequences of Indian customers' responses across different demographics to algorithms and their ability to sell, which may be the digitization marketing. We discovered that software developers' architecture is collaboration with marketing professionals who employ machines utilizing deep learning by taking consumer attitude, behavior, and choices into account. This will provide enormous benefits to businesses since correct information regarding customers will be readily available to marketers in the future. The performance of the machines under diverse settings is described using just a causal model and regression models. Furthermore, it provides practical, workable, and feasible research-driven answers to nearly every business-related challenge.
+ER  - 
+
+TY  - CONF
+TI  - User persona roles in the end-user web developing approach
+T2  - 2012 Second International Conference on Digital Information and Communication Technology and it's Applications (DICTAP)
+SP  - 415
+EP  - 420
+AU  - W. V. Siricharoen
+PY  - 2012
+KW  - Software
+KW  - Training
+KW  - Educational institutions
+KW  - Software engineering
+KW  - Electronic learning
+KW  - Electronic mail
+KW  - Human computer interaction
+KW  - End-user Development(EUD)
+KW  - Persona
+KW  - User Centered Design(UCD)
+KW  - Website Developing
+KW  - Software Engineering
+DO  - 10.1109/DICTAP.2012.6215394
+JO  - 2012 Second International Conference on Digital Information and Communication Technology and it's Applications (DICTAP)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2012 Second International Conference on Digital Information and Communication Technology and it's Applications (DICTAP)
+Y1  - 16-18 May 2012
+AB  - End-user is very important to require the system efficiently; however, most of the time they are not the one who create the system. The best thing they can do is give the system requirements and the system workflow to the developers. The ownership is more significant to include system acceptation by letting end-users design the system themselves. This aim of the research is to support the end-user web developing in software engineering discipline by using the real case scenario. The main task is to develop end-user personal website. The final result is that the end-user is able to create surveys/questionnaires online. This paper is the walk through and discussion approaches of how to utilize end-user persona. Evaluating exist tools by developers is also the essential step to generate the website according to enduser skills and requirements. The paper highlights the important issue of end-user involvement in the development processes. The end-user collaboration on the system is also shown in the paper. The conclusion and discussion of further research is addressed in the last part of the paper.
+ER  - 
+
+TY  - JOUR
+TI  - Tactical approaches for alleviating distance in global software development
+T2  - IEEE Software
+SP  - 22
+EP  - 29
+AU  - E. Carmel
+AU  - R. Agarwal
+PY  - 2001
+KW  - Programming
+KW  - Collaborative software
+KW  - Communication system control
+KW  - International collaboration
+KW  - Collaborative work
+KW  - Software testing
+KW  - Virtual groups
+KW  - Project management
+KW  - Technology management
+KW  - Cultural differences
+DO  - 10.1109/52.914734
+JO  - IEEE Software
+IS  - 2
+SN  - 1937-4194
+VO  - 18
+VL  - 18
+JA  - IEEE Software
+Y1  - March-April 2001
+AB  - To overcome the problem of distance in global software development, various managers are experimenting and quickly adjusting their tactical approaches. We discuss some emerging approaches and explain their motivations from conceptual and practical perspectives. The most intuitive approach for alleviating distance is to apply communication technologies, but this is not our focus. Rather, we examine tactics that go beyond communication technologies, tactics aimed at reducing intensive collaboration, national and organizational cultural differences, and temporal distance.
+ER  - 
+
+TY  - CONF
+TI  - Towards an adaptive man-machine interface for virtual environments
+T2  - Proceedings Intelligent Information Systems. IIS'97
+SP  - 90
+EP  - 94
+AU  - S. B. Banks
+AU  - M. R. Stytz
+AU  - E. Santos
+PY  - 1997
+KW  - User interfaces
+KW  - Virtual environment
+KW  - Intelligent agent
+KW  - Learning systems
+KW  - Symbiosis
+KW  - Displays
+KW  - Collaboration
+KW  - Motion analysis
+KW  - Position control
+KW  - Computational intelligence
+DO  - 10.1109/IIS.1997.645195
+JO  - Proceedings Intelligent Information Systems. IIS'97
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - Proceedings Intelligent Information Systems. IIS'97
+Y1  - 8-10 Dec. 1997
+AB  - We describe an approach to developing an adaptive virtual environment user interface to enable the user to perform a wide variety of tasks while immersed in the virtual environment. Currently, virtual environment operation places an unmanageable cognitive burden upon the user. While some advances in user interface design can alleviate some of this problem, the basic problem of information overload can not be adequately addressed solely through development of a better interface or provision of ad hoc decision support tools. We contend that a comprehensive design approach to the interface can improve user access to the virtual environment display parameters, analysis reports, conferencing and collaboration capabilities, intelligent agents for user assistance, motion and orientation controls, recording devices, and situation awareness aids. Our intelligent interface research effort, called Symbiotic Information Reasoning and Decision Support (SIRDS), addresses the issues related to the design and development of an adaptive, intelligent, learning man machine interface. Construction of the interface requires a mix of traditional human computer interaction, data visualization, and intelligent agents within a software engineering framework. The framework supports the symbiosis of human cognition and computational power that is required to deal with complex virtual environments.
+ER  - 
+
+TY  - CONF
+TI  - Applying Just-In-Time Learning Strategies to Equip Students with Project Management Tools and Knowledge
+T2  - 2025 IEEE Frontiers in Education Conference (FIE)
+SP  - 01
+EP  - 10
+AU  - N. B. A. Khan
+AU  - A. Q. Chen
+AU  - Q. Cao
+AU  - M. Y. H. Low
+PY  - 2025
+KW  - Industries
+KW  - Knowledge acquisition
+KW  - Project management
+KW  - Collaboration
+KW  - Tutorials
+KW  - Reflection
+KW  - Real-time systems
+KW  - Software development management
+KW  - Videos
+KW  - Software engineering
+KW  - Just-in-time pedagogy
+KW  - Self-directed learning
+KW  - Learning evaluation
+DO  - 10.1109/FIE63693.2025.11328146
+JO  - 2025 IEEE Frontiers in Education Conference (FIE)
+IS  - 
+SN  - 2377-634X
+VO  - 
+VL  - 
+JA  - 2025 IEEE Frontiers in Education Conference (FIE)
+Y1  - 2-5 Nov. 2025
+AB  - This innovative practice full paper explores how just-in-time teaching can improve students' practical skills in Git and project management tools within undergraduate software engineering courses. Many students struggle with applying GitHub workflows confidently, often resorting to self-learning via inconsistent or unreliable sources, including large language models. To address this, we designed and evaluated an instructional model that combines short, instructor-curated video tutorials, guided hands-on exercises, and immediate formative quizzes. These modules cover essential Git commands (git init, branching, merges), collaborative workflows (pull requests, project boards), and best practices. Our findings suggest that this just-in-time approach supports strong short-term knowledge acquisition, with students performing well in topic-aligned quizzes. However, some confidence gaps remain in complex topics, such as GitHub Projects and advanced. gitignore usage. These results highlight the potential of just-in-time, quiz-embedded instruction while suggesting the need for extended team-based practice to support deeper mastery.
+ER  - 
+
+TY  - CONF
+TI  - Designing Reusable LLM-Enhanced Assignments: A Quality-Oriented Framework for Software Engineering Education
+T2  - 2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)
+SP  - 2212
+EP  - 2217
+AU  - O. Manakina
+AU  - C. -H. Lung
+PY  - 2025
+KW  - Grounding
+KW  - Large language models
+KW  - Operating systems
+KW  - Education
+KW  - Learning (artificial intelligence)
+KW  - Cognitive load
+KW  - Software
+KW  - Programming profession
+KW  - Software engineering
+KW  - Guidelines
+KW  - large language models
+KW  - software engineering education
+KW  - cognitive load theory
+KW  - constructivism
+KW  - assignment design
+KW  - educational quality
+DO  - 10.1109/COMPSAC65507.2025.00310
+JO  - 2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)
+IS  - 
+SN  - 2836-3795
+VO  - 
+VL  - 
+JA  - 2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)
+Y1  - 8-11 July 2025
+AB  - Large Language Models (LLMs) are increasingly prevalent in software engineering (SE) practice, yet their integration into education remains improvised and lacks theoretical grounding. This paper presents a quality-oriented framework for LLM integration in programming curricula, drawing on Cognitive Load Theory and Constructivism. We demonstrate its utility by using an LLM (Claude Sonnet 3.7) to redesign an Operating Systems assignment, followed by expert evaluation. Results show that LLMs can serve as tools for curriculum design and aids for student learning. For instructors, LLMs streamline the redesign of assignments while maintaining quality. For learners, they provide structured guidance and promote metacognitive development. We position LLMs as reusable educational components that can improve learning outcomes for students and streamline material design for instructors, while preparing both for professional environments where Artificial Intelligence (AI) collaboration is increasingly expected.
+ER  - 
+
+TY  - CONF
+TI  - Role-based planning for systems engineering and project management
+T2  - 2004 IEEE International Conference on Systems, Man and Cybernetics (IEEE Cat. No.04CH37583)
+SP  - 5447
+EP  - 5454 vol.6
+AU  - J. Murdoch
+AU  - K. Astley
+PY  - 2004
+KW  - Systems engineering and theory
+KW  - Project management
+KW  - Aerospace industry
+KW  - Collaborative work
+KW  - Software engineering
+KW  - Aerospace engineering
+KW  - Application software
+KW  - Management information systems
+KW  - Process planning
+KW  - Proposals
+DO  - 10.1109/ICSMC.2004.1401060
+JO  - 2004 IEEE International Conference on Systems, Man and Cybernetics (IEEE Cat. No.04CH37583)
+IS  - 
+SN  - 1062-922X
+VO  - 6
+VL  - 6
+JA  - 2004 IEEE International Conference on Systems, Man and Cybernetics (IEEE Cat. No.04CH37583)
+Y1  - 10-13 Oct. 2004
+AB  - Interest in role-based models of collaborative work can be traced back to the development of computer based support tools for cooperative working, some twenty years ago. Role activity theory (RAT), one strand of research originating in the software engineering community, involves the formal modeling of roles and their interactions. This paper reviews industrial experience in using the RAT approach in an aerospace application. Practical experience suggests that there is a need for a methodology to develop effective role-based support information systems. A methodology is proposed for modeling and planning the role aspects of processes and projects, based on a cognitive management framework. The selective deployment of RAT-based tools is supported. A rationale for the proposals is provided and an example application from the system safety domain is discussed.
+ER  - 
+
+TY  - CONF
+TI  - Designing a Tool for Evacuation Plan Validation: Multi-Agent Simulations with Persona-Based UI
+T2  - 2025 IEEE/ACM 47th International Conference on Software Engineering: Software Engineering in Society (ICSE-SEIS)
+SP  - 140
+EP  - 150
+AU  - G. Zanfardino
+AU  - A. Di Marco
+AU  - M. Tucci
+PY  - 2025
+KW  - Adaptation models
+KW  - Disasters
+KW  - Urban areas
+KW  - User interfaces
+KW  - Data models
+KW  - Iterative methods
+KW  - Stakeholders
+KW  - Protection
+KW  - Software engineering
+KW  - Geographic information systems
+KW  - evacuation simulator
+KW  - software engineering
+KW  - agent-based models
+KW  - Geographic Information Systems
+KW  - urban resilience
+KW  - persona-based UI
+KW  - disaster preparedness
+DO  - 10.1109/ICSE-SEIS66351.2025.00020
+JO  - 2025 IEEE/ACM 47th International Conference on Software Engineering: Software Engineering in Society (ICSE-SEIS)
+IS  - 
+SN  - 2832-7616
+VO  - 
+VL  - 
+JA  - 2025 IEEE/ACM 47th International Conference on Software Engineering: Software Engineering in Society (ICSE-SEIS)
+Y1  - 27 April-3 May 2025
+AB  - Natural disasters (such as earthquakes) are unpredictable events that cannot be foreseen, so the unique strategy we have to reduce their impact and the risks for the citizens is to do prevention. In this context, we propose a methodology we followed to develop a highly customizable tool aimed at validating urban evacuation plans. Built with a focus on persona-based user interface (UI) design, the tool leverages software engineering methodologies to ensure scalability, dynamicity (e.g., simulating unpredictable events during the disaster), and adaptive UI for diverse user groups, including urban planners, civil protection agencies, and safety plan managers. By integrating agent-based models with Geographic Information Systems, the tool provides data-driven simulations that can be used to validate evacuation strategies. The tool was evaluated through two case studies conducted considering various urban environments, enabling iterative development through ongoing requirements elicitation and refinement in collaboration with the user groups.
+ER  - 
+
+TY  - CONF
+TI  - The adoption of the Scaled Agile Framework (SAFe) in non-agile organizations
+T2  - 2022 IEEE 28th International Conference on Engineering, Technology and Innovation (ICE/ITMC) & 31st International Association For Management of Technology (IAMOT) Joint Conference
+SP  - 1
+EP  - 8
+AU  - K. M. Nyandongo
+AU  - M. G. Madumo
+PY  - 2022
+KW  - Productivity
+KW  - Art
+KW  - Subspace constraints
+KW  - Memory management
+KW  - Project management
+KW  - Process control
+KW  - Collaboration
+KW  - Agile methodologies
+KW  - SAFe framework
+KW  - Agile Release Train (ART)
+DO  - 10.1109/ICE/ITMC-IAMOT55089.2022.10033246
+JO  - 2022 IEEE 28th International Conference on Engineering, Technology and Innovation (ICE/ITMC) & 31st International Association For Management of Technology (IAMOT) Joint Conference
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2022 IEEE 28th International Conference on Engineering, Technology and Innovation (ICE/ITMC) & 31st International Association For Management of Technology (IAMOT) Joint Conference
+Y1  - 19-23 June 2022
+AB  - The high project failure rate has been recognized as one of the challenges within the project management space and agile methodologies have been proposed to solve this challenge. In the last several years, many organizations have been using traditional project management methodologies, but they are now in the process of choosing an appropriate agile methodology as a substitute for the control-oriented, rigid, and inflexible traditional methodologies. Some are thinking about the move. The Scaled Agile Framework (SAFe) is an agile approach that brings into line collaboration between various teams in agile software development. It is not clear how non-agile organizations can implement the SAFe to derive organizational benefit and achieve transformation. The purpose of this study is to develop best practices to help in guiding agile adoption in non-agile organizations and determine the benefits, and challenges inherent to organizations implementing SAFe. The study outlines a 10-step implementation roadmap to be followed by non-agile organizations and identifies additional benefits experienced by the project team which includes defect reduction, skills sharing, and improved quality and productivity. The top three steps include (1) Train Lean-agile change agents, (2) Train executive manager leaders, and (3) Identifying value streams & ARTs.
+ER  - 
+
+TY  - CONF
+TI  - Software as a High-Tech Weapon in Ireland's Strategy
+T2  - 2015 IEEE 39th Annual Computer Software and Applications Conference
+SP  - 658
+EP  - 663
+AU  - C. McInerney
+AU  - T. Margaria
+PY  - 2015
+KW  - Computers
+KW  - Software
+KW  - Training
+KW  - Encoding
+KW  - Programming profession
+KW  - software
+KW  - high-tech
+KW  - education
+KW  - computer science
+KW  - schools
+KW  - outreach programme
+DO  - 10.1109/COMPSAC.2015.137
+JO  - 2015 IEEE 39th Annual Computer Software and Applications Conference
+IS  - 
+SN  - 0730-3157
+VO  - 3
+VL  - 3
+JA  - 2015 IEEE 39th Annual Computer Software and Applications Conference
+Y1  - 1-5 July 2015
+AB  - Lero's mission is to establish Ireland as a location synonymous with high quality software development through advanced research and smart collaboration, and through our education and outreach programme. An estimated 44,500 job openings are forecast in the ICT sector over the period to 2018. To ensure an adequate ICT skills supply pipeline, informing and effectively engaging relevant stake holders and the general public in the ICT domain is vital. This paper describes a number of educational initiatives run by Lero to address this challenge.
+ER  - 
+
+TY  - CONF
+TI  - A recommender system for technical software documentation in Wikis
+T2  - 2014 IEEE Biennial Congress of Argentina (ARGENCON)
+SP  - 393
+EP  - 398
+AU  - J. A. Diaz-Pace
+AU  - M. Nicoletti
+AU  - S. Schiaffino
+AU  - R. Crisanto
+AU  - M. Najle
+PY  - 2014
+KW  - Information services
+KW  - Electronic publishing
+KW  - Internet
+KW  - Software
+KW  - Monitoring
+KW  - Vectors
+KW  - Documentation
+DO  - 10.1109/ARGENCON.2014.6868525
+JO  - 2014 IEEE Biennial Congress of Argentina (ARGENCON)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2014 IEEE Biennial Congress of Argentina (ARGENCON)
+Y1  - 11-13 June 2014
+AB  - Technical knowledge is an important asset of today's software development projects. Collaborative and content management environments, such as Wikis, are becoming common nowadays for capturing such knowledge and sharing it among the project stakeholders. However, different stakeholders are often interested in subsets of the whole document repository, depending on specific information needs or tasks carried out. Thus, a common problem is that of information overload, which usually makes stakeholders unhappy when they are not able to find relevant documents. In this context, we have developed a recommendation system called SODER, which integrates a Wiki platform with a chat mechanism, and applies user profiling techniques in order to automatically infer the interests of the stakeholders as they work with the Wiki. A novel aspect of SODER is its ability to merge information from different sources when building the profiles. A preliminary evaluation of SODER has shown its potential for recommending relevant technical documents.
+ER  - 
+
+TY  - CONF
+TI  - CodeAid: A Unified AI Solution for Code Language Identification and Insights
+T2  - 2025 IEEE International Conference for Women in Innovation, Technology & Entrepreneurship (ICWITE)
+SP  - 1
+EP  - 6
+AU  - K. Prathik
+AU  - S. G. B. N
+AU  - B. Kalasareddy
+AU  - S. Tahoor
+PY  - 2025
+KW  - Deep learning
+KW  - Computer languages
+KW  - Codes
+KW  - Accuracy
+KW  - Generative AI
+KW  - Large language models
+KW  - Natural languages
+KW  - Training data
+KW  - Predictive models
+KW  - Software development management
+KW  - Generative AI
+KW  - Sequential model
+KW  - T5 small model
+KW  - Large Language Models (LLMs)
+KW  - Deep Learning
+DO  - 10.1109/ICWITE64848.2025.11307060
+JO  - 2025 IEEE International Conference for Women in Innovation, Technology & Entrepreneurship (ICWITE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE International Conference for Women in Innovation, Technology & Entrepreneurship (ICWITE)
+Y1  - 26-27 Sept. 2025
+AB  - In the realm of modern software development, the increasing diversity of programming languages poses significant challenges in understanding and collaboration across complex, multi-language codebases. This study introduces an innovative system that combines programming language prediction with human-readable code explanations to address these challenges. Utilizing advanced machine learning techniques, the system employs a Sequential Model for accurate language prediction and a fine-tuned T5 Small model for generating natural language explanations. Training data includes the Project CodeNet dataset for language classification and the Conala dataset for code explanation, ensuring a robust and comprehensive solution. Results demonstrate high performance, with 94.51% accuracy in language prediction and a BLEU score of 78.3 for explanation quality.
+ER  - 
+
+TY  - CONF
+TI  - CodeSync: Multi-Agent System for Programming Assistance and Deterministic Thinking
+T2  - 2025 2nd International Conference on Artificial Intelligence, Metaverse, and Cybersecurity (ICAMAC)
+SP  - 1
+EP  - 5
+AU  - B. Guhanesh
+AU  - M. S
+AU  - A. Sivaraman
+AU  - S. P
+PY  - 2025
+KW  - Codes
+KW  - Large language models
+KW  - Semantics
+KW  - Benchmark testing
+KW  - Cognition
+KW  - Reproducibility of results
+KW  - Multi-agent systems
+KW  - Software development management
+KW  - Residual neural networks
+KW  - Python
+KW  - Autism
+KW  - Brain Imaging
+KW  - MRI
+KW  - ResNet50
+KW  - VGG19
+KW  - InceptionV3
+DO  - 10.1109/ICAMAC67779.2025.11398733
+JO  - 2025 2nd International Conference on Artificial Intelligence, Metaverse, and Cybersecurity (ICAMAC)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 2nd International Conference on Artificial Intelligence, Metaverse, and Cybersecurity (ICAMAC)
+Y1  - 17-18 Oct. 2025
+AB  - Large language models (LLMs) have transformed programming and software development, but their non-deterministic nature poses challenges to reproducible program synthesis. This paper proposes a multi-agent system, CodeSync, designed to align LLMs with human-like reasoning by employing a facilitator agent to coordinate tasks, alongside sub-agents responsible for thinking, planning, execution, validation, and evaluation. Utilizing strict decoding and robust reasoning validation, CodeSync emulates human cognitive processes-receiving a cue, devising a plan, breaking it into steps, adapting based on outcomes, and iterating toward the goal. This collaborative architecture not only outperforms existing multi-agent systems but also excels with open-source models, as demonstrated by CodeSync's impressive scores of 87.4% on the HumanEval benchmark and 91.2% on the MBPP (Mostly Basic Python Problems) benchmark with Llama-4-maverick, thereby eliminating the need for a strong reasoning model within the architecture.
+ER  - 
+
+TY  - CONF
+TI  - Towards a policy-driven framework for adaptive Web services composition
+T2  - International Conference on Next Generation Web Services Practices (NWeSP'05)
+SP  - 6 pp.
+EP  - 
+AU  - A. Erradi
+AU  - P. Maheshwari
+AU  - S. Padmanabhuni
+PY  - 2005
+KW  - Web services
+KW  - Quality of service
+KW  - Context-aware services
+KW  - Application software
+KW  - Software engineering
+KW  - Collaboration
+KW  - Computer science
+KW  - Australia
+KW  - Programming
+KW  - Machine vision
+DO  - 10.1109/NWESP.2005.75
+JO  - International Conference on Next Generation Web Services Practices (NWeSP'05)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - International Conference on Next Generation Web Services Practices (NWeSP'05)
+Y1  - 22-26 Aug. 2005
+AB  - The variation of contexts in which a Web service could be used and the resulting variation in functional and quality of service (QoS) requirements motivates further research to extend Web services platforms to cater for differentiated service offerings and dynamic adaptability. Adaptability is an important requirement in the context of Web services to cater for the need of diverse set of client applications requesting customized view of consumed Web services to fit their own contexts and preferences. This paper presents an ongoing project to devise a novel service composition framework, named AdaptiveBPEL that leverages aspect-oriented software development (AOSD) techniques to open up the service composition for dynamic change in order to provide a greater degree of configurability and dynamic adaptability of Web services. This framework can: 1) easily adapt to changes in business rules, and collaboration policies governing service interactions; 2) provide different levels of functional and QoS offerings. The adaptation process is policy-driven to declaratively define the adaptive service behavior through dynamic injection of functional and non-functional extensions into a core service composition to allow on-demand and per-instance service adaptability.
+ER  - 
+
+TY  - JOUR
+TI  - The Social Developer: The Future of Software Development [Guest Editors' Introduction]
+T2  - IEEE Software
+SP  - 11
+EP  - 14
+AU  - T. Mens
+AU  - M. Cataldo
+AU  - D. Damian
+PY  - 2019
+KW  - Special issues and sections
+KW  - Software development management
+KW  - Software development
+KW  - Collaboration
+KW  - Sociotechnical systems
+KW  - Software engineering
+DO  - 10.1109/MS.2018.2874316
+JO  - IEEE Software
+IS  - 1
+SN  - 1937-4194
+VO  - 36
+VL  - 36
+JA  - IEEE Software
+Y1  - Jan.-Feb. 2019
+AB  - Contemporary Software Engineering has inevitably become much more social. Due to the size, complexity, and diversity of today's software systems, there is a need to interact across organizational, geographical, cultural, and socioeconomic boundaries. Large-scale software development now implies active user involvement and requires close cooperation and collaboration between team members and all types of development activities. Members of software projects across all roles must communicate and interact continuously with other project members as well as with a variety of stakeholders, such as users, analysts, suppliers, customers, and business partners. This theme issue aims to inform software engineering practitioners about current trends and recent advances in research and practice of sociotechnical analysis and support for large-scale software development.
+ER  - 
+
+TY  - CONF
+TI  - Message from the General Co-Chairs International Conference on Software Engineering (ICSE) 2024
+T2  - 2024 IEEE/ACM 46th International Conference on Software Engineering (ICSE)
+SP  - xxxvii
+EP  - xl
+AU  - A. C. R. Paiva
+AU  - R. Abreu
+PY  - 2024
+DO  - 
+JO  - 2024 IEEE/ACM 46th International Conference on Software Engineering (ICSE)
+IS  - 
+SN  - 1558-1225
+VO  - 
+VL  - 
+JA  - 2024 IEEE/ACM 46th International Conference on Software Engineering (ICSE)
+Y1  - 14-20 April 2024
+AB  - Welcome to the 46th edition of the IEEE/ACM International Conference on Software Engineering - ICSE 2024, set against the vibrant backdrop of Lisbon, Portugal. Acting as General Co-Chairs for this prestigious conference has been our great privilege and an extraordinary journey. Lisbon, where tradition and innovation merge seamlessly, is a beacon for technological advancement and cultural heritage. Portugal's capital is renowned not only for its historic sites, sunny disposition, and welcoming atmosphere but also for its dynamic technological ecosystem and educational institutions at the forefront of software engineering research. With Lisbon's rich history, cuttingedge companies, and thriving start-up scene, we are thrilled to invite you to an event that promises to be a melting pot of ideas, fostering groundbreaking discussions and collaborations. Let the scenic views of the Tagus River - which you will be seeing from Centro Cultural de Belém meeting rooms - and the charming streets of Lisbon inspire you as we delve into the latest developments and challenges in software engineering. Welcome to ICSE 2024 in Lisbon - a conference that promises to be as memorable and impactful as the city itself.
+ER  - 
+
+TY  - CONF
+TI  - Empowering the knowledge worker end-user software engineering in knowledge management
+T2  - 2015 International Conference on Evaluation of Novel Approaches to Software Engineering (ENASE)
+SP  - IS-7
+EP  - IS-7
+AU  - W. Staniszkis
+PY  - 2015
+DO  - 
+JO  - 2015 International Conference on Evaluation of Novel Approaches to Software Engineering (ENASE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2015 International Conference on Evaluation of Novel Approaches to Software Engineering (ENASE)
+Y1  - 29-30 April 2015
+AB  - Summary form only given. Rapid growth of international trade and cooperation on the one hand and the global Information and Communication Technology(ICT)-driven communication powered by the Internet have fuelled unprecedented expansion of global collaboration in practically all walks of human activity. Virtual organisations spanning not only diverse countries but also the entire regions become an ubiquitous and dynamic phenomenon. A good example are the European research programmes based on international project consortia, i.e. virtual organisations, characterised by well-defined goals to be attained within a specific time frame. Notwithstanding the ubiquity of such ICT environments as networking, email, social media and content management enhancing the capability of goal-oriented collaborating teams, jointly known as organization 2.0 platforms, much needs to be done to leverage investment in intellectual capital represented and produced by the knowledge workers. A novel architecture of a knowledge management system meeting the end-user software engineering requirements, thus empowering the knowledge worker to eliminate such intermediaries as system analysts and application programmers, will be discussed. Advantages of direct representation of user requirements in executable knowledge management application specification, as well as the resulting system agility and ease of maintenance will be presented. The state-of-the-art in the end-user software engineering area pertaining to the knowledge management systems realm will comprise information about the on-going research and development efforts. The principal features of a knowledge management system toolbox will be presented comprising such functional areas as semantic modelling of knowledge object repositories, adaptive management of knowledge management processes, as well as end-user graphic interface modelling and implementation.
+ER  - 
+
+TY  - CONF
+TI  - Welcome to the 3rd International Workshop on Learning from Other Disciplines for Requirements Engineering (D4RE'19)
+T2  - 2019 IEEE 27th International Requirements Engineering Conference Workshops (REW)
+SP  - 1
+EP  - 2
+AU  - A. Hess
+AU  - M. Trapp
+AU  - O. Karras
+AU  - N. Seyff
+AU  - K. Lauenroth
+PY  - 2019
+KW  - requirements engineering
+KW  - lessons learned
+KW  - challenges
+KW  - other domains
+KW  - synergies
+KW  - best practices
+DO  - 10.1109/REW.2019.00006
+JO  - 2019 IEEE 27th International Requirements Engineering Conference Workshops (REW)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2019 IEEE 27th International Requirements Engineering Conference Workshops (REW)
+Y1  - 23-27 Sept. 2019
+AB  - The D4RE workshop brings together a diversity of people who are interested in discussing the question "What can requirements engineering learn from other disciplines?" The overall goal of the workshop is to collaborate with experts from non-SE disciplines in order to develop a body of best practices from these disciplines and identify possible synergies with RE. Moreover, we aim to raise awareness for this interesting topic in the RE community and foster future collaborations across the boundaries of requirements engineering and software engineering. In this third edition, we aim to further enrich our existing body of ideas and identify synergies between non-SE disciplines and RE, inspired by the special theme: "Learning from Fiction - What can RE learn from famous characters or people acting in movies / TV series?"
+ER  - 
+
+TY  - CONF
+TI  - 1st International Workshop on Tools for Managing Globally Distributed Software Development (TOMAG 2007)
+T2  - International Conference on Global Software Engineering (ICGSE 2007)
+SP  - 278
+EP  - 279
+AU  - C. Amrit
+AU  - J. van Hillegersberg
+AU  - F. Harmsen
+PY  - 2007
+DO  - 10.1109/ICGSE.2007.2
+JO  - International Conference on Global Software Engineering (ICGSE 2007)
+IS  - 
+SN  - 2329-6313
+VO  - 
+VL  - 
+JA  - International Conference on Global Software Engineering (ICGSE 2007)
+Y1  - 27-30 Aug. 2007
+AB  - The advent of global distribution of software development has made managing collaboration and coordination among developers more difficult due to various reasons including physical distance, differences in time, cultural differences etc. A nearly total absence of informal communication among developers makes coordinating work in a globally distributed setting more critical. The goal of this workshop is to provide an opportunity for researchers and industry practitioners to explore both the state-of-the art in tools and methodologies for managing global software development (GSD).
+ER  - 
+
+TY  - CONF
+TI  - Message from the General Chair DSD 2023
+T2  - 2023 26th Euromicro Conference on Digital System Design (DSD)
+SP  - xxii
+EP  - xxii
+AU  - R. Stojanović
+PY  - 2023
+DO  - 10.1109/DSD60849.2023.00005
+JO  - 2023 26th Euromicro Conference on Digital System Design (DSD)
+IS  - 
+SN  - 2771-2508
+VO  - 
+VL  - 
+JA  - 2023 26th Euromicro Conference on Digital System Design (DSD)
+Y1  - 6-8 Sept. 2023
+AB  - It is my great pleasure to welcome you to the prestige EUROMICRO events, the 26th Euromicro Conference on Digital System Design (DSD'2023) and the 49th Euromicro Conference on Software Engineering and Advanced Applications (SEAA'2023). Traditionally, these conferences are held jointly that results in a strong synergistic effect end enhanced collaboration opportunities among diverse, but interrelated scientists.
+ER  - 
+
+TY  - CONF
+TI  - Ongoing research agenda on the Internet of Things (IoT) in the context of Artificial Intelligence (AI)
+T2  - 2017 International Conference on Infocom Technologies and Unmanned Systems (Trends and Future Directions) (ICTUS)
+SP  - 1
+EP  - 1
+AU  - Z. Maamar
+PY  - 2017
+DO  - 10.1109/ICTUS.2017.8285967
+JO  - 2017 International Conference on Infocom Technologies and Unmanned Systems (Trends and Future Directions) (ICTUS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2017 International Conference on Infocom Technologies and Unmanned Systems (Trends and Future Directions) (ICTUS)
+Y1  - 18-20 Dec. 2017
+AB  - This talk presents our ongoing research agenda on the Internet of Things (IoT) in the context of Artificial Intelligence (AI). sThree initiatives define this agenda: integration of IoT into business process management, agentification of things, and mutation of things. IoT is among the latest ICT developments that is making the boundaries between reality and fiction vanish. According to Mark Weiser, “…The most profound technologies are those that disappear. They weave themselves into the fabric of everyday life until they are indistinguishable from it”i. And according to Gartnerii, 6.4 billion connected things were in use in 2016, up 3% from 2015, and will reach 20.8 billion by 2020. In the first initiative, we adopt storytelling principles to design and develop Process of Things (PoT). A PoT is specified as a story whose script indicates the characters that things will play as well as the scenes that will feature these things. A PoT also allows things to collaborate by offering value-added services to end-users. A system implementing PoT will be presented during the talk. In the second initiative, we shed the light on some obstacles that are slowing downIoTexpansion and adoption, for instance diversity of things' development technologies and communication standards, users' reluctance and sometimes rejection due to privacy invasion, lack of killer applications that would demonstrate their necessity, lack of an IoT-oriented software engineering discipline, and finally, the passive nature of things. Because of this nature, things are restricted to sending data to third parties or (basic) processing data prior to their transfer to third parties, too. We are examining how to empower things with additional capabilities that would make them proactive. This means that things can for instance, reach out to peers that expose collaborative attitude, form dynamic communities when necessary, avoid peers that expose malicious attitude, be accountable for their actions, etc. While we already see some encouraging signs of thing empowerment through initiatives like semantic things, Internet of social things, Internet of agents, and agents of things, we propose the agentification of things from a conceptual perspective exemplified with norms and an operational perspective exemplified with commitments. In conjunction with thing agentification, we present during the talk the third initiative that examines thing mutation in the sense that things will bind and/or unbind capabilities on the fly (and as they see fit). To ensure mutation success we consider first, the context in which things operate and second, policies that impact things' decisions to bind/unbind capabilities. We motivate mutation decisions with 3 factors: performance so that a thing remains competitive/attractive, adaptation so that a thing remains responsive, and survivability so that a thing remains in business.
+ER  - 
+
+TY  - CONF
+TI  - Computational thinking and creative practice
+T2  - 2012 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC)
+SP  - 3
+EP  - 3
+AU  - A. Blackwell
+PY  - 2012
+DO  - 10.1109/VLHCC.2012.6344467
+JO  - 2012 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC)
+IS  - 
+SN  - 1943-6106
+VO  - 
+VL  - 
+JA  - 2012 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC)
+Y1  - 30 Sept.-4 Oct. 2012
+AB  - End-user programmers have experiences of computation that are different from those of professional software engineers or people trained in computer science. We now understand that these different experiences arise from different motivations, different approaches to the task of programming, and different expectations about the outcomes. This talk reports results from a 10 year programme of research, engaging with collaborators who have been sought out precisely because their motivations, work methods and intentions are as different as possible from typical engineering programmers. These investigations have involved the development of a wide range of novel programmable systems and notations designed for use by choreographers, composers, musicians, and visual artists. The findings extend previous analyses of computational experience such as the attention investment model of abstraction use, and the cognitive dimensions of notations, drawing attention to ways of programming that are not only utilitarian, but playful and engaging. Research of this kind also helps us to understand that there are not necessarily different kinds of people in the world - those who are creative or not - but rather different ways of engaging with technology, available to all designers painting from the palette of human-centric computing systems.
+ER  - 
+
+TY  - CONF
+TI  - Message from the Chair of IEEE Computer Society Thailand Chapter
+T2  - 2024 21st International Joint Conference on Computer Science and Software Engineering (JCSSE)
+SP  - VI
+EP  - VI
+AU  - K. Chinnasarn
+PY  - 2024
+DO  - 10.1109/JCSSE61278.2024.10613696
+JO  - 2024 21st International Joint Conference on Computer Science and Software Engineering (JCSSE)
+IS  - 
+SN  - 2642-6579
+VO  - 
+VL  - 
+JA  - 2024 21st International Joint Conference on Computer Science and Software Engineering (JCSSE)
+Y1  - 19-22 June 2024
+AB  - On behalf of the IEEE Computer Society Thailand Chapter, I extend a warm welcome to all attendees of the 2024 - 21st Joint Conference on Computer Science and Software Engineering. This conference stands as a pivotal platform for the exchange of groundbreaking ideas, the presentation of state-of-the-art research, and the facilitation of collaborations among experts, scholars, and practitioners in our ever-evolving field. Furthermore, this event receives technical co-sponsorship from the IEEE Thailand Section, and all papers accepted and presented will be considered for inclusion in the esteemed IEEEXplore® Digital Library, subject to meeting its stringent scope and quality criteria. I extend my congratulations to all authors whose papers have earned acceptance for presentation at this esteemed conference.
+ER  - 
+
+TY  - CONF
+TI  - Message from the General Chair DSD 2022
+T2  - 2022 25th Euromicro Conference on Digital System Design (DSD)
+SP  - 01
+EP  - 01
+AU  - G. M. Callico
+PY  - 2022
+DO  - 10.1109/DSD57027.2022.00005
+JO  - 2022 25th Euromicro Conference on Digital System Design (DSD)
+IS  - 
+SN  - 2771-2508
+VO  - 
+VL  - 
+JA  - 2022 25th Euromicro Conference on Digital System Design (DSD)
+Y1  - 31 Aug.-2 Sept. 2022
+AB  - It is my great pleasure to welcome you to the main EUROMICRO event, the joint 25th Digital Systems Design (DSD 2022) and the 48th Software Engineering and Advanced Applications (SEAA 2022) Conferences. The integration of these two high quality conferences enables connections and collaboration opportunities among these diverse but highly interrelated fields. I am honored to host the DSD/SEAA event in Gran Canaria, one of the most important islands of Canary Islands in Spain. Particularly, the event will be held in the south of the island, in Meloneras (Maspalomas), surrounded by a fascinating landscape of ravines and protected areas, and just seven hundred meters from the golden-sand beach of Maspalomas, declared Protected Natural Area with the category of Special Nature Reserve since 1994. The south of the island of Gran Canaria gathers most of the island's tourism and brings together a huge number of high-level hotels and holiday resorts. The COVID-19 pandemic has diminished the number of conferences held in-person over the past two years, moving many events to virtual and decreasing the face-to-face experience for researchers around the globe, logically prioritizing the health, safety, and wellbeing of the attendees. With the improved current situation, the DSD/SEAA Organizing Committee have decided to support the return to normality by planning a totally in-person event, but providing the possibility to authors of certain countries, which still cannot travel to Gran Canaria due to the COVID-19 restrictions, to give their presentations online. First of all, I would like to thank all the authors for their high-quality research and their decision to present their work at DSD/SEAA. I would also like to thank the Program Chairs, Himar Fabelo and Samuel Ortega for DSD, as well as Regina Hebig and Andreas Wortmann for SEAA, the Track Chairs, the Program Committees members, and associate reviewers for their excellent work to select high-quality works and provide meaningful feedback to authors. Additionally, I would like to take this opportunity to thank the entire DSD Steering Committee (Lech Jozwiak, Hana Kubatova, Paris Kitsos, Antonio Nuñez, Francesco Leporati, José Silva Matos, and Eugenio Villar), the entire SEAA Steering Committee (Michel Chaudron, Onur Demirors, Stefan Biffl and Rick Rabiser), the publication chair (Amund Skavhaung), the organizing chair (Pedro Carballo) and the publicity chair (João Canas Ferreira). Finally, I would like to thank the local organizing committee (Maria Castro, Raquel Leon, Abian Hernandez, Beatriz Martinez, Laura Quintana, Antonio Rodriguez, Carlos Vega and Eduardo Quevedo) for their continuous work and support in the preparation of the event. I hope DSD/SEAA in Gran Canaria will bring the relaxing atmosphere required for a profitable scientific experience and a wonderful personal stay.
+ER  - 
+
+TY  - CONF
+TI  - Frontiers in Education 2011
+T2  - 2011 Frontiers in Education Conference (FIE)
+SP  - 1
+EP  - 3
+PY  - 2011
+DO  - 10.1109/FIE.2011.6143160
+JO  - 2011 Frontiers in Education Conference (FIE)
+IS  - 
+SN  - 2377-634X
+VO  - 
+VL  - 
+JA  - 2011 Frontiers in Education Conference (FIE)
+Y1  - 12-15 Oct. 2011
+AB  - The following topics are dealt with: crowded curriculum innovation; learning module; energy engineer; online learning; K-12 initiative; engineering project; teaching management; course design; engineering design teaching; project-based learning; global competency development; software engineering education; cognitive process; ill-defined problem solving; global engineering education; international educator; sustainability; teamwork; communication; student success enhancement; student development enhancement; introductory engineering course; student research; engineering laboratory; information technology; women engineer; graduate student; graduate program; student work assessment; open-ended problem; project-based course design; cost-effective teaching; critical thinking; lifelong learning; leadership development; values development; engineering curricula; faculty development; project-anchored approach; team-based approach; student learning; military veteran; online course; curricular innovation; CSET course teaching; formal languages; computer engineering; professional development workshop; high school CS teacher; CS2013 computer science curriculum guidelines project; professional skills development; professional skills assessment; service learning; design education; games; mathematical foundation; science foundation; engineering teaching kit; student misconception; digital resources; entrepreneurial skills; engineering faculty; engineering education research; distance education; undergraduate research experience; introductory programming course; engineering undergraduate ethical development; cross-college curriculum development; virtual learning; pre-college outreach; multi-institution collaboration; discovery-based curriculum module; accreditation; outreach program; mobile instructional technology; authoring instructional technology; quality assurance; female engineering student; minority engineering student; classroom creativity; engineering attitude assessment; engineering skills assessment; ABET professional skills measurement; problem based learning; eLearning; CSET instructional technology design; and Iberain America.
+ER  - 
+
+TY  - CONF
+TI  - [Title page]
+T2  - 2011 44th Hawaii International Conference on System Sciences
+SP  - 1
+EP  - 2
+PY  - 2011
+DO  - 10.1109/HICSS.2011.442
+JO  - 2011 44th Hawaii International Conference on System Sciences
+IS  - 
+SN  - 1530-1605
+VO  - 
+VL  - 
+JA  - 2011 44th Hawaii International Conference on System Sciences
+Y1  - 4-7 Jan. 2011
+AB  - The following topics are dealt with: collaboration systems and technologies; teaching and learning technologies; cognitive perspectives on collaboration; global software development; collaboration in virtual worlds and metaverses; collaborative modeling; creativity in teams and organizations; distributed group decision making opportunities and challenges; global virtual teams; human-computer interaction; negotiation support systems and emergency response information systems; social networks; from universities to YouTube; and technology mediated collaborations in health care.
+ER  - 
+
+TY  - CONF
+TI  - [Front cover]
+T2  - 2012 45th Hawaii International Conference on System Sciences
+SP  - C1
+EP  - C1
+PY  - 2012
+DO  - 10.1109/HICSS.2012.701
+JO  - 2012 45th Hawaii International Conference on System Sciences
+IS  - 
+SN  - 1530-1605
+VO  - 
+VL  - 
+JA  - 2012 45th Hawaii International Conference on System Sciences
+Y1  - 4-7 Jan. 2012
+AB  - The following topics are dealt with: collaboration systems; teaching; learning technologies; cognitive perspectives; collaborative modeling; cross-organizational collaboration; cross-border IS/IT collaboration; distributed group decision-making; global virtual teams; human-computer interaction; negotiation support systems; object oriented GUI; social media; e-business transformation; social networks; healthcare; managerial decision support; fuzzy logic; soft computing; intelligent decision support; supply chain management; digital libraries; information access; social informatics; electric energy systems; information security; trust; electronic government; e-policy; e-governance; infrastructure security; HCI; consumer health informatics issues; data mining; biomedical informatics; digital economy; electronic marketing; social networking; Web mining; knowledge management; business process management; end user computing; radio frequency identification; agile software engineering; digital forensics; secure cloud computing; software product lines; software testing and wireless networks.
+ER  - 
+
+TY  - CONF
+TI  - Table of contents
+T2  - 2014 IIAI 3rd International Conference on Advanced Applied Informatics
+SP  - v
+EP  - xix
+PY  - 2014
+DO  - 10.1109/IIAI-AAI.2014.4
+JO  - 2014 IIAI 3rd International Conference on Advanced Applied Informatics
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2014 IIAI 3rd International Conference on Advanced Applied Informatics
+Y1  - 31 Aug.-4 Sept. 2014
+AB  - The following topics are dealt with: data mining; Japanese WordNet synonym misplacement detection; social network; recommender system; sentiment analysis; workshop-based instruction; Japanese public libraries; machine learning methods; collaborative Web presentation support system; SMS4 ultracompact hardware implementation; wireless sensor networks; personalized public transportation recommendation system; adaptive user interface; NIS-Apriori algorithm; GetRNIA software tool; rough set-based rule generation; tree-Ga bump hunting; neural network model; weighted citation network analysis; sound proofing ventilation unit; touch interaction; mutually dependent Markov decision processes; ozone treatment; dynamic query optimization; big data; learner activity recognition; IoT-security approach; nutrition-based vegetable production; farm product cultivation; polynomial time mat learning; C-deterministic regular formal graph system; article abstract key expression extraction; English text comprehension; online social games; knowledge creation; knowledge utilization; online stock trading; customer behavior analysis; project-based collaborative learning; in-field mobile game-based learning activities; e-portfolio system design; self-regulated learning ontological model; mobile augmented reality based scaffolding platform; context-aware mobile Japanese conversation learning system; English writing error classification; image processing; outside-class learning; exercise-centric teaching materials; UML modeling; online historical document reading literacy; MMORPG-based learning environment; computer courses; undergraduate education; energy management system; higher education; decentralised auction-based bandwidth allocation; wireless networked control systems; resource scheduling algorithm; embedded cloud computing; Poisson distribution; Japanese seismic activity; suspect vehicle detection; 3D network traffic visualization; Web information retrieval; agent based disaster evacuation assist system; electroencephalogram; random number generator; multiagent simulations; multicore environment; CPU scheduler; multithreaded processes; reserve-price biddings; real-time traffic signal control; evolutionary computation; robot-assisted rehabilitation system; hybrid automata; Batik motif classification; color-texture-based feature extraction; backpropagation; multimedia storytelling; e-tourism service; Web mining; search engine; simulation-based e-learning mobile application software; library classification training system; WebQuest learning strategy; context-aware ubiquitous English learning; support vector machine; RFID tag ownership transfer protocol; cognitive linguistics; collaborative software engineering learning; write-access reduction method; NVM-DRAM hybrid memory; garbage collection; parallel indexing scheme; lazy-updating snoop cache protocol; distributed storage system; ITS application; software engineering education; ophthalmic multimodal imaging system; injected bug classification; secure live virtual machine migration; flash memory management; genetic programming; heterogeneous databases; time series similarity search; concurrency control program generation; incremental data migration; multidatabase system; software release time decision making; analytic hierarchy process; interactive genetic algorithm; biometric intelligence; talking robots; archaeological ruin analysis; GIS; optical wireless pedestrian-support systems; visual impairment; extreme programming; Japanese e-commerce Web sites; Chinese sign language animation; hearing-impaired people mammography inspection; geographical maps; electroculogram; XML element retrieval technique; image recognition; reinforcement learning; ECU formal verification; gasoline direct injection engines; earthquake disaster simulation; smart devices for autistic children; RoboCup rescue simulation; inductive logic programming; master-slave asynchronous evolutionary hybrid algorithm; VANET routing optimization; and Web image sharing services.
+ER  - 
+
+TY  - CONF
+TI  - [Front cover]
+T2  - 2012 IEEE International Conference on Technology Enhanced Education (ICTEE)
+SP  - c1
+EP  - c1
+PY  - 2012
+DO  - 10.1109/ICTEE.2012.6208590
+JO  - 2012 IEEE International Conference on Technology Enhanced Education (ICTEE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2012 IEEE International Conference on Technology Enhanced Education (ICTEE)
+Y1  - 3-5 Jan. 2012
+AB  - The following topics are dealt with: technology enhanced education; personalized e-learning system; software engineering virtual labs; students e-dissertation; self directed adaptive e-portfolio architecture; computer literacy; educational technology acceleration; ACM-learning architecture; social media; second generation tag cloud; educational Web site; Web based collaborative learning environments; intelligent question answering conversational agent; optimized e-allotment algorithm; educational databases; augmented vocational tools; video lectures; collaborative educational network; online student evaluation; educational informatics; EduPad; tablet based educational system; mobile learning; adaptive test sheet generation; Kloud; virtual elastic knowledge cloud; LabVIEW; mobile vocational education; My Desk; cloud subset preserving mining; ontology supported inference system; profile-learning based differential assessment method; remote virtual laboratory; student learning process tracing; online courses; and virtual learning tool.
+ER  - 
+
+TY  - CONF
+TI  - [Copyright notice]
+T2  - 2010 International Symposium on Collaborative Technologies and Systems
+SP  - 1
+EP  - 1
+PY  - 2010
+DO  - 10.1109/CTS.2010.5478531
+JO  - 2010 International Symposium on Collaborative Technologies and Systems
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2010 International Symposium on Collaborative Technologies and Systems
+Y1  - 17-21 May 2010
+AB  - The following topics are dealt with: knowledge engineering; multi-agent systems; semantic Web; open source software; social collaborative virtual environment; relational access control; authentication; software development; intelligent sensor networks; multi-criteria decision making; cyberinfrastructure; content management; cultural heritage; health care; data mining; agent interaction; sensor Web enablement technology; SCADA systems; data security; cloud computing; workflow management systems; context-aware application; enterprise application integration; and social networks.
+ER  - 
+
+TY  - JOUR
+TI  - Open RAN: The Definitive Guide
+T2  - IEEE Wireless Communications
+SP  - 8
+EP  - 8
+AU  - R. N. Mitra
+AU  - B. Rong
+PY  - 2024
+KW  - Book reviews
+KW  - Open systems
+KW  - Radio access networks
+KW  - Computer architecture
+KW  - Network security
+KW  - Network resource management
+KW  - Collaboration
+KW  - 5G mobile communication
+KW  - 3GPP
+DO  - 10.1109/MWC.2024.10495326
+JO  - IEEE Wireless Communications
+IS  - 2
+SN  - 1558-0687
+VO  - 31
+VL  - 31
+JA  - IEEE Wireless Communications
+Y1  - April 2024
+AB  - Apart from 3GPP specifications for 5G and beyond, the Open Radio Access Network (RAN) initiative has garnered tremendous excitement from the mobile industry. As a result, the O-RAN Alliance has emerged as the primary open RAN specification body, drawing contributions from major mobile operators and telco players. Leading mobile operators and equipment vendors are actively advocating for the deployment of O-RAN in the field, aiming to break free from vendor lock-in and unleash the full potential of AI-powered cloud-native RAN. This book is a collaborative effort by a group of industry experts, addressing the timely need for a comprehensive understanding of the Open RAN movement, its current status, and future roadmaps. Structured into 12 chapters, the book provides in-depth insights into various technical concepts related to Open RAN. It covers the overview of O-RAN architecture, explores various interfaces, highlights critical security aspects, discusses software development initiatives, and elucidates testing and integration activities. The content is presented in a clear and accessible manner, making it suitable for a broad audience of technical readers. This book explores O-RAN architectures, functions of O-RAN RIC/SMO and interfaces, key procedures, and deployment strategies in diverse cloud environments. The introduction of AI/ML-driven applications on O-RAN RICs accelerates the attainment of goals such as energy reduction in RAN, enhanced user experiences, and enablement of precise network resource management. This is achieved through the development of innovative xApps and rApps. Developers of xApps and rApps, as well as telecommunications professionals in general, can derive valuable insights from this book to better understand the intricacies of O-RAN specifications.
+ER  - 
+
+

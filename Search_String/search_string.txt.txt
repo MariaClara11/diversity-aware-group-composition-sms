@@ -1,0 +1,29 @@
+(("software engineer*" OR
+"software develop*" OR
+"software project*" OR
+"software team*")
+
+AND
+
+("team formation" OR
+"group formation" OR
+"team composition" OR
+"group composition" OR
+"team allocation" OR
+"team staffing" OR
+teamwork OR
+collaborat*)
+
+AND
+
+(divers* OR
+skill* OR
+competenc* OR
+personality OR
+gender OR
+cognitive OR
+cultural OR
+inclusion* OR
+profile* OR
+"human factor*")
+)
